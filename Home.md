@@ -10,11 +10,11 @@
 # ETH交易API
 
 ## REST API
-* [REST API 简介](REST_introduction)<br>
-* [签名认证](REST_authentication)<br>
-* [请求说明](REST_request)<br>
-* [API Reference](REST_api_reference)<br>
-* [错误代码](REST_error_code)<br>
+* [REST API 简介](https://github.com/huobiapi/ETH_Trade/wiki/REST_introduction)<br>
+* [签名认证](https://github.com/huobiapi/ETH_Trade/wiki/REST_authentication)<br>
+* [请求说明](https://github.com/huobiapi/ETH_Trade/wiki/REST_request)<br>
+* [API Reference](https://github.com/huobiapi/ETH_Trade/wiki/REST_api_reference)<br>
+* [错误代码](https://github.com/huobiapi/ETH_Trade/wiki/REST_error_code)<br>
 * [代码示例](https://github.com/huobiapi/ETH_Trade)<br>
 
 # BTC、LTC行情、交易API
