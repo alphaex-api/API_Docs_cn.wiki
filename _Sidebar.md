@@ -1,10 +1,10 @@
-##REST API
-###简介
+## REST API
+### 简介
 * [请求过程](REST-Trade-API-Method)<br>
 * [代码示例](REST-Code-Instance)<br>
 * [错误代码](REST-Error-Code)<br>
 
-###REST交易API
+### REST交易API
 * [获取个人资产信息](REST-get_account_info)<br>
 * [获取所有正在进行的委托](REST-get_orders)<br>
 * [获取委托详情](REST-order_info)<br>
@@ -24,12 +24,12 @@
 * [查询可申请杠杆额度](REST-get_loan_available)<br>
 * [查询杠杆列表](REST-get_loans)<br>
 
-###REST行情API
+### REST行情API
 * [分时行情图](REST-Interval)<br>
 * [实时行情图](REST-Candlestick-Chart)<br>
 * [买卖盘和实时成交数据](REST-Order-Book-and-TAS)<br>
 
-##FIX行情交易API（V2）(只支持人民币现货交易)
+## FIX行情交易API（V2）(只支持人民币现货交易)
 * [火币FIX API简介](FIX-v2-General)<br>
 * [会话管理](FIX-v2-Session)<br>
 * [交易接口](FIX-v2-Trading Interface)<br>
@@ -37,7 +37,7 @@
 * [异常返回消息](FIX-v2-Reject)<br>
 * [API参考实例](FIX-v2-API-instances)<br>
 
-##WebSocket行情API
+## WebSocket行情API
 * [引言](WebSocket-General)<br>
 * [行情API使用说明](WebSocket-Market-API-introduction)<br>
 * [数据格式](WebSocket-Data-formats)<br>
