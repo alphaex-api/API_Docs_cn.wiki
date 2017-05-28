@@ -17,7 +17,7 @@
 * [错误代码](https://github.com/huobiapi/ETH_Trade/wiki/REST_error_code)<br>
 * [代码示例](https://github.com/huobiapi/ETH_Trade)<br>
 
-# BTC、LTC行情、交易API
+# BTC、LTC行情交易API
 
 ## REST API
 ### 简介
