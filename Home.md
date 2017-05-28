@@ -7,7 +7,7 @@
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/ETH_Trade)<br>
 
-# ETH交易API文档
+# ETH交易API
 
 ## REST API
 * [REST API 简介](REST_introduction)<br>
