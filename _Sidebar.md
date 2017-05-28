@@ -32,7 +32,7 @@
 ## FIX行情交易API（V2）(只支持人民币现货交易)
 * [火币FIX API简介](FIX-v2-General)<br>
 * [会话管理](FIX-v2-Session)<br>
-* [交易接口](FIX-v2-Trading Interface)<br>
+* [交易接口](FIX-v2-Trading-Interface)<br>
 * [行情接口](FIX-v2-Market-Data-Interface)<br>
 * [异常返回消息](FIX-v2-Reject)<br>
 * [API参考实例](FIX-v2-API-instances)<br>
