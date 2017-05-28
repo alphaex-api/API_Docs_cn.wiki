@@ -1,11 +1,13 @@
-##REST API
-###简介
+(ETH API文档请前往：[ETH 文档](https://github.com/huobiapi/ETH_Trade/wiki))
+
+## REST API
+### 简介
 * 请求过程 [`Trade-API-Method`](REST-Trade-API-Method)<br>
 * 代码示例 [`Code-Instance`](REST-Code-Instance)<br>
 * 错误代码 [`Error-Code`](REST-Error-Code)<br>
 * 获取访问密钥 [`Create-Access-Key`](Create-REST-Trade-API-Access-Key)<br>
 
-###REST交易API
+### REST交易API
 * 获取个人资产信息 [`get_account_info`](REST-get_account_info)<br>
 * 获取所有正在进行的委托 [`get_orders`](REST-get_orders)<br>
 * 获取委托详情 [`order_info`](REST-order_info)<br>
@@ -25,12 +27,12 @@
 * 查询可申请杠杆额度 [`get_loan_available`](REST-get_loan_available)<br>
 * 查询杠杆列表 [`get_loans`](REST-get_loans)<br>
 
-###REST行情API
+### REST行情API
 * 分时行情图 [`Interval`](REST-Interval)<br>
 * 实时行情图 [`Candlestick-Chart`](REST-Candlestick-Chart)<br>
 * 买卖盘和实时成交数据 [`Order-Book-and-TAS`](REST-Order-Book-and-TAS)<br>
 
-##FIX行情交易API（V2）(只支持人民币现货交易)
+## FIX行情交易API（V2）(只支持人民币现货交易)
 * 火币FIX API简介[`General`](FIX-v2-General)<br>
 * 会话管理 [`Session`](FIX-v2-Session)<br>
 * 交易接口 [`Trading Interface`](FIX-v2-Trading Interface)<br>
@@ -38,7 +40,7 @@
 * 异常返回消息[`FIX-v2-Reject`](FIX-v2-Reject)<br>
 * API参考实例 [`API-instances`](FIX-v2-API-instances)<br>
 
-##WebSocket行情API
+## WebSocket行情API
 * 引言 [`General`](WebSocket-General)<br>
 * 行情API使用说明 [`Market-API-introduction`](WebSocket-Market-API-introduction)<br>
 * 数据格式 [`Data-formats`](WebSocket-Data-formats)<br>
