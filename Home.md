@@ -1,6 +1,27 @@
 (ETH API文档请前往：[ETH 文档](https://github.com/huobiapi/ETH_Trade/wiki))
 
+# 新版WebSocket行情API（支持BTC、LTC、ETH）
+
+* [WebSocket API简介](WS_introduction)<br>
+* [请求说明](WS_request)<br>
+* [API Reference](WS_api_reference)<br>
+* [错误代码](WS_error_code)<br>
+* [代码示例](https://github.com/huobiapi/ETH_Trade)<br>
+
+# ETH交易API文档
+
 ## REST API
+* [REST API 简介](REST_introduction)<br>
+* [签名认证](REST_authentication)<br>
+* [请求说明](REST_request)<br>
+* [API Reference](REST_api_reference)<br>
+* [错误代码](REST_error_code)<br>
+* [代码示例](https://github.com/huobiapi/ETH_Trade)<br>
+
+# BTC、LTC行情、交易API
+
+## REST API
+
 ### 简介
 * 请求过程 [`Trade-API-Method`](REST-Trade-API-Method)<br>
 * 代码示例 [`Code-Instance`](REST-Code-Instance)<br>
@@ -40,7 +61,7 @@
 * 异常返回消息[`FIX-v2-Reject`](FIX-v2-Reject)<br>
 * API参考实例 [`API-instances`](FIX-v2-API-instances)<br>
 
-## WebSocket行情API
+## 旧版WebSocket行情API
 * 引言 [`General`](WebSocket-General)<br>
 * 行情API使用说明 [`Market-API-introduction`](WebSocket-Market-API-introduction)<br>
 * 数据格式 [`Data-formats`](WebSocket-Data-formats)<br>
