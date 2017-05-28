@@ -1,4 +1,3 @@
-(ETH API文档请前往：[ETH 文档](https://github.com/huobiapi/ETH_Trade/wiki))
 
 # 新版WebSocket行情API（支持BTC、LTC、ETH）
 
