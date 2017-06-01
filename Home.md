@@ -1,5 +1,5 @@
 
-# WebSocket行情API
+# WebSocket行情API(支持BTC、LTC、ETH)
 
 * [WebSocket API简介](https://github.com/huobiapi/ETH_Trade/wiki/WS_introduction)<br>
 * [请求说明](https://github.com/huobiapi/ETH_Trade/wiki/WS_request)<br>
