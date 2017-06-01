@@ -1,5 +1,5 @@
 
-# 新版WebSocket行情API（支持BTC、LTC、ETH）
+# ETH WebSocket行情API
 
 * [WebSocket API简介](https://github.com/huobiapi/ETH_Trade/wiki/WS_introduction)<br>
 * [请求说明](https://github.com/huobiapi/ETH_Trade/wiki/WS_request)<br>
@@ -51,17 +51,3 @@
 * 分时行情图 [`Interval`](REST-Interval)<br>
 * 实时行情图 [`Candlestick-Chart`](REST-Candlestick-Chart)<br>
 * 买卖盘和实时成交数据 [`Order-Book-and-TAS`](REST-Order-Book-and-TAS)<br>
-
-## FIX行情交易API（V2）(只支持人民币现货交易)
-* 火币FIX API简介[`General`](FIX-v2-General)<br>
-* 会话管理 [`Session`](FIX-v2-Session)<br>
-* 交易接口 [`Trading Interface`](FIX-v2-Trading-Interface)<br>
-* 行情接口 [`Market-Data-Interface`](FIX-v2-Market-Data-Interface)<br>
-* 异常返回消息[`FIX-v2-Reject`](FIX-v2-Reject)<br>
-* API参考实例 [`API-instances`](FIX-v2-API-instances)<br>
-
-## 旧版WebSocket行情API
-* 引言 [`General`](WebSocket-General)<br>
-* 行情API使用说明 [`Market-API-introduction`](WebSocket-Market-API-introduction)<br>
-* 数据格式 [`Data-formats`](WebSocket-Data-formats)<br>
-* API参考实例 [`API-instances`](WebSocket-API-instances)<br>
