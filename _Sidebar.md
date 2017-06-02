@@ -1,21 +1,17 @@
+# [WebSocket行情API（支持BTC、LTC、ETH）](WS_introduction)<br>
+* [WebSocket API简介](WS_introduction)<br>
+* [请求说明](WS_request)<br>
+* [API Reference](WS_api_reference)<br>
+* [错误代码](WS_error_code)<br>
+* [代码示例](WS_demo)<br>
 
-# WebSocket行情API（支持BTC、LTC、ETH）
-
-* [WebSocket API简介](https://github.com/huobiapi/ETH_Trade/wiki/WS_introduction)<br>
-* [请求说明](https://github.com/huobiapi/ETH_Trade/wiki/WS_request)<br>
-* [API Reference](https://github.com/huobiapi/ETH_Trade/wiki/WS_api_reference)<br>
-* [错误代码](https://github.com/huobiapi/ETH_Trade/wiki/WS_error_code)<br>
-* [代码示例](https://github.com/huobiapi/ETH_Trade)<br>
-
-# ETH交易API
-
-## REST API
-* [REST API 简介](https://github.com/huobiapi/ETH_Trade/wiki/REST_introduction)<br>
-* [签名认证](https://github.com/huobiapi/ETH_Trade/wiki/REST_authentication)<br>
-* [请求说明](https://github.com/huobiapi/ETH_Trade/wiki/REST_request)<br>
-* [API Reference](https://github.com/huobiapi/ETH_Trade/wiki/REST_api_reference)<br>
-* [错误代码](https://github.com/huobiapi/ETH_Trade/wiki/REST_error_code)<br>
-* [代码示例](https://github.com/huobiapi/ETH_Trade)<br>
+# [ETH交易API](REST_introduction)<br>
+* [REST API简介](REST_introduction)<br>
+* [签名认证](REST_authentication)<br>
+* [请求说明](REST_request)<br>
+* [API Reference](REST_api_reference)<br>
+* [错误代码](REST_error_code)<br>
+* [代码示例](REST-Code-Instance)<br>
 
 # BTC、LTC行情交易API
 
