@@ -1,0 +1,52 @@
+# 请求说明
+
+
+1. 行情API访问地址为be.huobi.com/ws。
+2. WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用pako。（[pako](https://github.com/nodeca/pako) 是一个支持压缩和解压 GZIP 的库）
+3. [ws](https://github.com/websockets/ws) 是 Node.js 下的 WebSocket 库。
+4. 关于心跳：WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 `ping` message，对方返回 `pong` message。
+
+WebSocket Server 发送心跳：
+```
+{"ping": 18212558000}
+```
+ WebSocket Client 应该返回：
+```
+ {"pong": 18212558000}
+```
+注：返回的数据里面的 `"pong"` 的值为收到的 `"ping"` 的值
+注：WebSocket Client 和 WebSocket Server 建立连接之后，WebSocket Server 每隔 `5s`（这个频率可能会变化） 会向 WebSocket Client 发起一次心跳，WebSocket Client 忽略心跳2次后，WebSocket Server 将会主动断开连接。
+
+
+WebSocket Client 发送心跳：
+```
+{"ping": 18212553000}
+```
+注：发送的 message 里面，"ping" 的值必须为 Long 类型，否则返回错误信息：
+```
+{
+  "ts": 1492420473027,
+  "status": "error",
+  "err-code": "bad-request",
+  "err-msg": "invalid ping"
+}
+```
+
+WebSocket Server 会返回：
+```
+{"pong": 18212553000}
+```
+注：返回的数据里面的 `"pong"` 的值为收到的 `"ping"` 的值
+
+5. topic 格式
+
+订阅数据和请求数据都要使用 `topic`，`topic` 的语法如下：
+
+| topic 类型      | topic 语法                     | 描述                                       |
+| ------------- | ---------------------------- | ---------------------------------------- |
+| KLine         | market.$symbol.kline.$period | $period 可选值：{ 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year } |
+| Market Depth  | market.$symbol.depth.$type   | $type 可选值：{ percent10, step1, step2, step3, step4, step5 } |
+| Trade Detail  | market.$symbol.trade.detail  |                                          |
+| Market Detail | market.$symbol.detail        |                                          |
+
+* `$symbol` 为币种，可选值： { ethcny }
