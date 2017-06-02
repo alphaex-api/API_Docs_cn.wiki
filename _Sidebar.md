@@ -3,7 +3,7 @@
 * [请求说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
 * [错误代码](WS_error_code)<br>
-* [代码示例](WS_demo)<br>
+* [代码示例](https://github.com/huobiapi/eth-api-sample)<br>
 
 # [ETH交易API](REST_introduction)<br>
 * [REST API简介](REST_introduction)<br>
@@ -11,7 +11,7 @@
 * [请求说明](REST_request)<br>
 * [API Reference](REST_api_reference)<br>
 * [错误代码](REST_error_code)<br>
-* [代码示例](REST-Code-Instance)<br>
+* [代码示例](https://github.com/huobiapi/eth-api-sample)<br>
 
 # BTC、LTC行情交易API
 
