@@ -766,7 +766,7 @@ list字段说明
 请求响应例子:
 
 ```
-/* GET /v1/order/orders/{order-id}/matchresults */
+/* GET /v1/order/orders/matchresults */
 {
   "status": "ok",
   "data": [
