@@ -5,7 +5,7 @@
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/eth-api-sample)<br>
 
-# [ETH交易API](REST_introduction)<br>
+# [ETH行情、交易API](REST_introduction)<br>
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
 * [请求说明](REST_request)<br>
