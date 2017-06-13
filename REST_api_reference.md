@@ -83,7 +83,7 @@ tick 说明:
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
 | symbol       | true  | string | 币种                |       | ethcny                                   |
-| type         | true  | string | Depth 类型          |       | percent10(当前价上下10%深度), step0, step1, step2, step3, step4, step5（合并深度0-5） |
+| type         | true  | string | Depth 类型          |       | step0, step1, step2, step3, step4, step5（合并深度0-5） |
 | long-polling | false | string | 是否启用 Long-polling | false | true, false                              |
 
 响应数据:
