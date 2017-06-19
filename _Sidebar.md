@@ -3,7 +3,7 @@
 * [请求说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
 * [错误代码](WS_error_code)<br>
-* [代码示例](https://github.com/huobiapi/eth-api-sample)<br>
+* [代码示例](https://github.com/huobiapi/websocket-api-sample)<br>
 
 # [ETH行情、交易API](REST_introduction)<br>
 * [REST API简介](REST_introduction)<br>
