@@ -20,6 +20,7 @@ code 的具体解释, 参考对应的 `err-msg`.
 | bad-argument | 无效参数 |
 | api-signature-not-valid | API签名错误 |
 | gateway-internal-error | 系统繁忙，请稍后再试|
+|security-require-assets-password|需要输入资金密码|
 |audit-failed| 下单失败|
 |ad-ethereum-addresss| 请输入有效的以太坊地址|
 |order-accountbalance-error| 账户余额不足|
