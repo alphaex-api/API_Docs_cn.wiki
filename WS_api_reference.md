@@ -187,7 +187,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 {
   "status": "ok",
   "rep": "market.btccny.kline.1min",
-  "data": [
+  "tick": [
     {
       "amount": 1.6206,
       "count":  3,
@@ -269,7 +269,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
   "rep": "market.btccny.kline.1min",
   "status": "ok",
   "id": "id10",
-  "data": [
+  "tick": [
     {
       "amount": 17.4805,
       "count":  27,
@@ -401,7 +401,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
   "rep": "market.btccny.detail",
   "status": "ok",
   "id": "id12",
-  "data": {
+  "tick": {
     "amount": 12224.2922,
     "open":   9790.52,
     "close":  10195.00,
