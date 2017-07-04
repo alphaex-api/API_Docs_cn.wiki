@@ -328,6 +328,22 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 }
 ```
 
+data 说明:
+
+```
+  "data": [
+    "bids": [
+    [买1价,买1量]
+    [买2价,买2量]
+    //more data here
+    ]
+    "asks": [
+    [卖1价,卖1量]
+    [卖2价,卖2量]
+    //more data here
+    ]
+  ]
+```
 返回数据的例子：
 ```
 {
@@ -335,9 +351,16 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
   "status": "ok",
   "id": "id10",
   "data": [
+    "bids": [
     [9786.3900,0.0098], // [price, amount]
     [9792.5947,0.0560],
     // more Market Depth data here
+    ]
+    "asks": [
+    [11010.9800,0.0099]
+    [11011.3900,2.0000]
+    //more data here
+    ]
   ]
 }
 ```
