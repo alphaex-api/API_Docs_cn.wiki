@@ -97,7 +97,7 @@ tick 说明:
 data 说明: 
 
 ```
-  “data”: [
+  "data": [
 {
     "id": K线id,
     "amount": 成交量,
