@@ -83,7 +83,7 @@ tick 说明:
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
 | symbol       | true  | string | 币种                |       | ethcny                                   |
 | period       | true  | string | K线类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
-| size | false | string | 获取数量 | 150 | 1-2000的整数 |
+| size | false | integer | 获取数量 | 150 | [1,2000] |
 
 响应数据: 
 
