@@ -2,7 +2,7 @@
 
 ### 行情API
 
-#### GET /market/kline 获取最新的K线数据
+#### GET /market/kline 获取最新K线数据
 
 请求参数: 
 
@@ -107,8 +107,7 @@ data 说明:
     "low": 最低价,
     "high": 最高价,
     "vol": 成交额, 即 sum(每一笔成交价 * 该笔的成交量)
-  },
-// more data here
+  }
 ]
 ```
 
@@ -136,7 +135,6 @@ data 说明:
 }
 
 /* GET /market/history/kline?period=not-exist&size=200&symbol=ethcny */
-
 {
   "ts": 1490758171271,
   "status": "error",
@@ -145,7 +143,6 @@ data 说明:
 }
 
 /* GET /market/history/kline?period=1day&size=not-exist&symbol=ethcny */
-
 {
   "ts": 1490758221221,
   "status": "error",
@@ -154,7 +151,6 @@ data 说明:
 }
 
 /* GET /market/history/kline?period=1day&size=200&symbol=not-exist */
-
 {
   "ts": 1490758171271,
   "status": "error",
@@ -163,6 +159,73 @@ data 说明:
 }
 ```
 
+#### GET /market/detail/merged 获取聚合行情(Ticker)
+
+请求参数: 
+
+| 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
+| ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
+| symbol       | true  | string | 币种                |       | ethcny                                   |
+
+响应数据: 
+
+| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围           |
+| ------ | ---- | ------ | ---------------------------------------- | -------------- |
+| status | true | string | 请求处理结果                                   | "ok" , "error" |
+| ts     | true | number | 响应生成时间点，单位：毫秒                            |                |
+| tick   | true | object | K线数据                                 |                |
+| ch     | true | string | 数据所属的 channel，格式： market.$symbol.detail.merged |                |
+
+tick 说明: 
+
+```
+  "tick": {
+    "id": K线id,
+    "amount": 成交量,
+    "count": 成交笔数,
+    "open": 开盘价,
+    "close": 收盘价,当K线为最晚的一根时，是最新成交价
+    "low": 最低价,
+    "high": 最高价,
+    "vol": 成交额, 即 sum(每一笔成交价 * 该笔的成交量)
+    “bid”: [买1价,买1量],
+    “Ask”: [卖1价,卖1量]
+  }
+
+```
+
+请求响应示例: 
+
+```
+/* GET /market/detail/merged?symbol=ethcny */
+{
+"status":"ok",
+"ch":"market.ethcny.detail.merged",
+"ts":1499225276950,
+"tick":{
+  "id":1499225271,
+  "ts":1499225271000,
+  "close":1885.0000,
+  "open":1960.0000,
+  "high":1985.0000,
+  "low":1856.0000,
+  "amount":81486.2926,
+  "count":42122,
+  "vol":157052744.85708200,
+  "ask":[1885.0000,21.8804],
+  "bid":[1884.0000,1.6702]
+  }
+}
+
+/* GET /market/detail/merged?symbol=not-exist */
+{
+  "ts": 1490758171271,
+  "status": "error",
+  "err-code": "invalid-parameter",
+  "err-msg": "invalid symbol”
+}
+
+```
 
 #### GET /market/depth 获取 Market Depth 数据
 
@@ -172,7 +235,6 @@ data 说明:
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
 | symbol       | true  | string | 币种                |       | ethcny                                   |
 | type         | true  | string | Depth 类型          |       | step0, step1, step2, step3, step4, step5（合并深度0-5） |
-| long-polling | false | string | 是否启用 Long-polling | false | true, false                              |
 
 响应数据:
 
@@ -269,7 +331,6 @@ tick 说明:
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
 | symbol       | true  | string | 币种                |       | ethcny      |
-| long-polling | false | string | 是否启用 Long-polling | false | true, false |
 
 响应数据:
 
@@ -338,7 +399,6 @@ tick 说明：
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
 | symbol       | true  | string | 币种                |       | ethcny      |
-| long-polling | false | string | 是否启用 Long-polling | false | true, false |
 
  响应数据:
 
