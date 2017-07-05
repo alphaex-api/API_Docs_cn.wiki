@@ -2,7 +2,7 @@
 
 ### 行情API
 
-1. GET /market/kline 获取 KLine 数据
+#### GET /market/kline 获取最新的K线数据
 
 请求参数: 
 
@@ -10,7 +10,6 @@
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
 | symbol       | true  | string | 币种                |       | ethcny                                   |
 | period       | true  | string | KLine 类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
-| long-polling | false | string | 是否启用 Long-polling | false | true, false                              |
 
 响应数据: 
 
@@ -18,7 +17,7 @@
 | ------ | ---- | ------ | ---------------------------------------- | -------------- |
 | status | true | string | 请求处理结果                                   | "ok" , "error" |
 | ts     | true | number | 响应生成时间点，单位：毫秒                            |                |
-| tick   | true | object | KLine 数据                                 |                |
+| tick   | true | object | K线数据                                 |                |
 | ch     | true | string | 数据所属的 channel，格式： market.$symbol.kline.$period |                |
 
 tick 说明: 
@@ -76,7 +75,96 @@ tick 说明:
 }
 ```
 
-2. GET /market/depth 获取 Market Depth 数据
+#### GET /market/history/kline 获取多个K线数据
+
+请求参数: 
+
+| 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
+| ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
+| symbol       | true  | string | 币种                |       | ethcny                                   |
+| period       | true  | string | K线类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
+| size | false | string | 获取数量 | 150 | 1-2000的整数 |
+
+响应数据: 
+
+| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围           |
+| ------ | ---- | ------ | ---------------------------------------- | -------------- |
+| status | true | string | 请求处理结果                                   | "ok" , "error" |
+| ts     | true | number | 响应生成时间点，单位：毫秒                            |                |
+| tick   | true | object | KLine 数据                                 |                |
+| ch     | true | string | 数据所属的 channel，格式： market.$symbol.kline.$period |                |
+
+data 说明: 
+
+```
+  “data”: [
+{
+    "id": K线id,
+    "amount": 成交量,
+    "count": 成交笔数,
+    "open": 开盘价,
+    "close": 收盘价,当K线为最晚的一根时，是最新成交价
+    "low": 最低价,
+    "high": 最高价,
+    "vol": 成交额, 即 sum(每一笔成交价 * 该笔的成交量)
+  },
+// more data here
+]
+```
+
+请求响应示例: 
+
+```
+/* GET /market/history/kline?period=1day&size=200&symbol=ethcny */
+{
+  "status": "ok",
+  "ch": "market.ethcny.kline.1day",
+  "ts": 1499223904680,
+  “Data”: [
+{
+    "id": 1499184000,
+    "amount": 37593.0266,
+    "count": 0,
+    "open": 1935.2000,
+    "close": 1879.0000,
+    "low": 1856.0000,
+    "high": 1940.0000,
+    "vol": 71031537.97866500
+  },
+// more data here
+]
+}
+
+/* GET /market/history/kline?period=not-exist&size=200&symbol=ethcny */
+
+{
+  "ts": 1490758171271,
+  "status": "error",
+  "err-code": "invalid-parameter",
+  "err-msg": "invalid period"
+}
+
+/* GET /market/history/kline?period=1day&size=not-exist&symbol=ethcny */
+
+{
+  "ts": 1490758221221,
+  "status": "error",
+  "err-code": "bad-request",
+  "err-msg": "invalid size, valid range: [1,2000]"
+}
+
+/* GET /market/history/kline?period=1day&size=200&symbol=not-exist */
+
+{
+  "ts": 1490758171271,
+  "status": "error",
+  "err-code": "invalid-parameter",
+  "err-msg": "invalid symbol"
+}
+```
+
+
+#### GET /market/depth 获取 Market Depth 数据
 
 请求参数:
 
@@ -174,7 +262,7 @@ tick 说明:
 ```
 
 
-3. GET /market/trade 获取 Trade Detail 数据
+#### GET /market/trade 获取 Trade Detail 数据
 
 请求参数:
 
@@ -243,7 +331,7 @@ tick 说明：
 ```
 
 
-4. GET /market/detail 获取 Market Detail 24小时成交量数据
+#### GET /market/detail 获取 Market Detail 24小时成交量数据
 
  请求参数:
 
@@ -310,7 +398,7 @@ tick 说明:
 
 ### 公共API
 
-1.  GET /v1/common/symbols 查询系统支持的所有交易对
+####  GET /v1/common/symbols 查询系统支持的所有交易对
 
  请求参数:
 (无)
@@ -339,7 +427,7 @@ tick 说明:
 }
 ```
 
-2. GET /v1/common/currencys 查询系统支持的所有币种
+####  GET /v1/common/currencys 查询系统支持的所有币种
 
  请求参数:
 
@@ -364,7 +452,7 @@ currency list
 }
 ```
 
-3.  GET /v1/common/timestamp 查询系统当前时间
+####  GET /v1/common/timestamp 查询系统当前时间
 
 请求参数:
 
@@ -388,7 +476,7 @@ currency list
 
 ### 用户资产API
 
-1. GET /v1/account/accounts 查询当前用户的所有账户
+####  GET /v1/account/accounts 查询当前用户的所有账户
 
 请求参数:
 
@@ -419,7 +507,7 @@ currency list
 }
 ```
 
-2.  GET /v1/account/accounts/{account-id}/balance 查询指定账户的余额
+####  GET /v1/account/accounts/{account-id}/balance 查询指定账户的余额
 
 请求参数
 
@@ -483,7 +571,7 @@ list字段说明
 
 ### 交易API
 
-1. POST /v1/order/orders 创建一个新的订单请求
+####  POST /v1/order/orders 创建一个新的订单请求
 
 请求参数
 
@@ -519,7 +607,7 @@ list字段说明
 }
 ```
 
-2.  POST /v1/order/orders/{order-id}/place 执行一个订单
+####  POST /v1/order/orders/{order-id}/place 执行一个订单
 
 请求参数: 
 
@@ -543,7 +631,7 @@ list字段说明
 }
 ```
 
-3. POST /v1/order/orders/{order-id}/submitcancel  申请撤销一个订单请求
+####  POST /v1/order/orders/{order-id}/submitcancel  申请撤销一个订单请求
 
 请求参数: 
 
@@ -567,7 +655,7 @@ list字段说明
 }
 ```
 
-4.  GET /v1/order/orders/{order-id} 查询某个订单详情
+####  GET /v1/order/orders/{order-id} 查询某个订单详情
 
 请求参数: 
 
@@ -623,7 +711,7 @@ list字段说明
 }
 ```
 
-5. GET /v1/order/orders/{order-id}/matchresults  查询某个订单的成交明细
+####  GET /v1/order/orders/{order-id}/matchresults  查询某个订单的成交明细
 
 请求参数:
 
@@ -669,7 +757,7 @@ list字段说明
 }
 ```
 
-6. GET /v1/order/orders 查询当前委托、历史委托
+####  GET /v1/order/orders 查询当前委托、历史委托
 
 请求参数:
 
@@ -734,7 +822,7 @@ list字段说明
 }
 ```
 
-7.  GET /v1/order/matchresults 查询当前成交、历史成交
+####  GET /v1/order/matchresults 查询当前成交、历史成交
 
 请求参数:
 
@@ -790,7 +878,7 @@ list字段说明
 
 > **仅支持提现到【安全地址】**
 
-1. GET /v1/dw/withdraw-virtual/addresses 查询虚拟币提现地址
+####  GET /v1/dw/withdraw-virtual/addresses 查询虚拟币提现地址
 
 请求参数:
 
@@ -821,7 +909,7 @@ list字段说明
 }
 ```
 
-2. POST /v1/dw/withdraw-virtual/create 申请提现虚拟币
+####  POST /v1/dw/withdraw-virtual/create 申请提现虚拟币
 
 请求参数:
 
@@ -849,7 +937,7 @@ list字段说明
 }
 ```
 
-3.  POST /v1/dw/withdraw-virtual/{withdraw-id}/place 确认申请虚拟币提现
+####  POST /v1/dw/withdraw-virtual/{withdraw-id}/place 确认申请虚拟币提现
 
 请求参数:
 
@@ -873,7 +961,7 @@ list字段说明
 }
 ```
 
-4. POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel 申请取消提现虚拟币
+####  POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel 申请取消提现虚拟币
 
 请求参数:
 
