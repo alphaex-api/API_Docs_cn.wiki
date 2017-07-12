@@ -621,23 +621,23 @@ list字段说明
         "type": "frozen",
         "balance": "328048.1199920000"
       },
-      {
-        "currency": "eth",
+     {
+        "currency": "etc",
         "type": "trade",
         "balance": "499999894616.1302471000"
       },
       {
-        "currency": "eth",
+        "currency": "etc",
         "type": "frozen",
         "balance": "9786.6783000000"
       }
-      {
-        "currency": "etc",
+     {
+        "currency": "eth",
         "type": "trade",
         "balance": "499999894616.1302471000"
       },
       {
-        "currency": "etc",
+        "currency": "eth”,
         "type": "frozen",
         "balance": "9786.6783000000"
       }
