@@ -1,11 +1,11 @@
-# [WebSocket行情API（支持BTC、LTC、ETH、ETC）](WS_introduction)<br>
+# WebSocket行情API(BTC、LTC、ETH、ETC)<br>
 * [WebSocket API简介](WS_introduction)<br>
 * [请求说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/websocket-api-sample)<br>
 
-# [新REST行情、交易API(支持ETH、ETC)](REST_introduction)<br>
+# 新REST行情、交易API(ETH、ETC)<br>
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
 * [请求说明](REST_request)<br>
@@ -13,7 +13,7 @@
 * [错误代码](REST_error_code)<br>
 * [代码示例](https://github.com/huobiapi/eth-api-sample)<br>
 
-# BTC、LTC行情交易API
+# REST行情交易API(BTC、LTC)
 
 ## REST API
 ### 简介
@@ -37,7 +37,7 @@
 * [查询提币BTC/LTC](REST-get_withdraw_coin_result)<br> 
 * [账户内转账](REST-transfer)<br> 
 
-### REST行情API
+### REST行情API(BTC、LTC)
 * [分时行情图](REST-Interval)<br>
 * [实时行情图](REST-Candlestick-Chart)<br>
 * [买卖盘和实时成交数据](REST-Order-Book-and-TAS)<br>
