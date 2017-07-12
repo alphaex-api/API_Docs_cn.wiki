@@ -659,7 +659,7 @@ list字段说明
 | amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
 | price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
 | source     | false | string | 订单来源                              | api  |                                          |
-| symbol     | true  | string | 交易对                               |      |                                          |
+| symbol     | true  | string | 交易对                               |      | ethcny, etccny                              |
 | type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 响应数据:
@@ -809,7 +809,7 @@ list字段说明
 | order-id      | true | long   | 订单 ID    |                                          |
 | price         | true | string | 成交价格     |                                          |
 | source        | true | string | 订单来源     | api                                      |
-| symbol        | true | string | 交易对      |                                          |
+| symbol        | true | string | 交易对      | ethcny, etccny                                         |
 | type          | true | string | 订单类型     | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 请求响应例子:
@@ -841,7 +841,7 @@ list字段说明
 
 | 参数名称       | 是否必须  | 类型     | 描述                     | 默认值  | 取值范围                                     |
 | ---------- | ----- | ------ | ---------------------- | ---- | ---------------------------------------- |
-| symbol     | true  | string | 交易对                    |      |                                          |
+| symbol     | true  | string | 交易对                    |      |ethcny, etccny                                          |
 | types      | false | string | 查询的订单类型组合，使用','分割      |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |                                          |
 | end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |                                          |
@@ -962,7 +962,7 @@ list字段说明
 
 | 参数名称     | 是否必须 | 类型     | 描述   | 默认值  | 取值范围 |
 | -------- | ---- | ------ | ---- | ---- | ---- |
-| currency | true | string | 币种   |      |      |
+| currency | true | string | 币种   |      | eth, etc     |
 
 响应数据: 
 
