@@ -323,7 +323,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 #### 请求 Market Depth 数据的例子
 ```
 {
-  "req": "market.btccny.depth.percent10",
+  "req": "market.btccny.depth.step0",
   "id": "id10"
 }
 ```
@@ -347,7 +347,7 @@ data 说明:
 返回数据的例子：
 ```
 {
-  "rep": "market.btccny.depth.percent10",
+  "rep": "market.btccny.depth.step0",
   "status": "ok",
   "id": "id10",
   "data": [
