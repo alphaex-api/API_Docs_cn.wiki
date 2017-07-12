@@ -1,5 +1,5 @@
 
-# WebSocket行情API(支持BTC、LTC、ETH)
+# WebSocket行情API(支持BTC、LTC、ETH、ETC)
 
 * [WebSocket API简介](WS_introduction)<br>
 * [请求说明](WS_request)<br>
