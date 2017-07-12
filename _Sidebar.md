@@ -1,11 +1,11 @@
-# [WebSocket行情API（支持BTC、LTC、ETH）](WS_introduction)<br>
+# [WebSocket行情API（支持BTC、LTC、ETH、ETC）](WS_introduction)<br>
 * [WebSocket API简介](WS_introduction)<br>
 * [请求说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/websocket-api-sample)<br>
 
-# [ETH行情、交易API](REST_introduction)<br>
+# [REST行情、交易API(新)支持ETH、ETC](REST_introduction)<br>
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
 * [请求说明](REST_request)<br>
