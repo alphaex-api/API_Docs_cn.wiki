@@ -5,7 +5,7 @@
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/websocket-api-sample)<br>
 
-# [REST行情、交易API(新)支持ETH、ETC](REST_introduction)<br>
+# [新REST行情、交易API(支持ETH、ETC)](REST_introduction)<br>
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
 * [请求说明](REST_request)<br>
