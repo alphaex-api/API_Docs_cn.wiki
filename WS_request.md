@@ -50,3 +50,4 @@ WebSocket Server 会返回：
 | Market Detail | market.$symbol.detail        |                                          |
 
 * `$symbol` 为币种，可选值： { ethcny }
+* 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
