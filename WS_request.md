@@ -76,7 +76,7 @@ WebSocket Server 会返回：
   "id": "id generate by client"
 }
 ```
-* `"req"` 的值为 **topic** 请参考 `"5. topic格式"` 的 **topic 格式**
+* `"req"` 的值为 **topic** ，请参考 `"5. topic格式"` 的 **topic 格式**
 
 **正确请求数据的例子**
 
@@ -159,7 +159,7 @@ WebSocket Server 会返回：
   "id": "id1"
 }
 ```
-* `"sub"` 的值为 **topic** 请参考 `"5. topic格式"` 的 **topic 格式**
+* `"sub"` 的值为 **topic** ，请参考 `"5. topic格式"` 的 **topic 格式**
 
 订阅成功返回数据的例子：
 ```
