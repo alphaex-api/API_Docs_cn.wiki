@@ -14,8 +14,8 @@
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc |
-| period       | true  | string | KLine 类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
+| symbol       | true  | string | 交易对                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc |
+| period       | true  | string | K线周期          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 
 响应数据: 
 
@@ -87,7 +87,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc    |
+| symbol       | true  | string | 交易对                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc    |
 | period       | true  | string | K线类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 | size | false | integer | 获取数量 | 150 | [1,2000] |
 
@@ -171,7 +171,7 @@ data 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
+| symbol       | true  | string | 交易对                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
 
 响应数据: 
 
@@ -239,7 +239,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
+| symbol       | true  | string | 交易对                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
 | type         | true  | string | Depth 类型          |       | step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
 
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
@@ -338,7 +338,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
+| symbol       | true  | string | 交易对                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
 
 响应数据:
 
@@ -406,7 +406,7 @@ tick 说明：
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
+| symbol       | true  | string | 交易对                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
 
  响应数据:
 
