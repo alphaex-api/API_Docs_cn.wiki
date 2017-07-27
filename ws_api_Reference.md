@@ -1,4 +1,4 @@
-# API Reference
+# WebSocket API Reference
 
 ## 订阅数据(pub/sub) 与 取消订阅(unsub)
 
