@@ -350,6 +350,21 @@ data 说明
 }
 ```
 
+data 说明：
+```
+  "data": [
+    {
+      "id":        消息ID,
+      "price":     成交价,
+      "time":      成交时间,
+      "amount":    成交量,
+      "direction": 成交方向,
+      "tradeId":   成交ID,
+      "ts":        发送时间
+    }
+  }
+```
+
 ## 请求 Trade Detail 数据 market.$symbol.trade.detail 
 
 ```
