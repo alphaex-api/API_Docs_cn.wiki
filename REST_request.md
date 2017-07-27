@@ -1,6 +1,14 @@
 ##  请求说明
 
-1. 行情API请求地址为be.huobi.com/market，交易和查询API请求地址为be.huobi.com/v1。
+1. 访问地址
+
+| 访问地址 | 适用站点 | 适用功能 | 适用交易对 |
+|----|----|----|----|
+| https://be.huobi.com/market|火币主站 huobi.com | 行情 | ETH/CNY, ETC/CNY |
+| https://be.huobi.com/v1|火币主站 huobi.com| 交易、提币 | 同上 |
+| https://api.huobi.pro/market|火币PRO huobi.pro| 行情 | ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+| https://api.huobi.pro/v1|火币PRO huobi.pro| 交易、提币 | 同上  |
+
 2. POST请求头信息中必须声明 Content-Type:application/json。
 3. 所有请求参数请按照 API 说明进行参数封装。
 4. 将封装好参数的 API 请求通过 POST 或 GET 的方式提交到服务器。
