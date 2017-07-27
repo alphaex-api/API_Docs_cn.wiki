@@ -1,7 +1,14 @@
 # 请求说明
 
 
-1. ETH、ETC行情API访问地址为wss://be.huobi.com/ws；BTC、LTC行情API访问地址为wss://api.huobi.com/ws
+1. 访问地址
+
+| 访问地址 | 适用站点 |适用交易对 |
+|----|----|----|
+| wss://api.huobi.com/ws | 火币主站 huobi.com  | BTC/CNY, LTC/CNY |
+| wss://be.huobi.com/ws|火币主站 huobi.com| ETH/CNY, ETC/CNY |
+| wss://api.huobi.pro/ws|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+
 2. WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用pako。（[pako](https://github.com/nodeca/pako) 是一个支持压缩和解压 GZIP 的库）
 3. [ws](https://github.com/websockets/ws) 是 Node.js 下的 WebSocket 库。
 4. 关于心跳：WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 `ping` message，对方返回 `pong` message。
