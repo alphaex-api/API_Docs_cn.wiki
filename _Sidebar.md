@@ -1,13 +1,15 @@
-# WebSocket行情API(huobi.com & huobi.pro)<br>
-BTC/CNY, ETH/CNY, LTC/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC
+# WebSocket行情API<br>
+**适用于huobi.com & huobi.pro**<br>
+支持BTC/CNY, ETH/CNY, LTC/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC<br>
 * [WebSocket API简介](WS_introduction)<br>
 * [请求说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/websocket-api-sample)<br>
 
-# 新REST行情、交易API(huobi.com & huobi.pro)<br>
-ETH/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC
+# 新REST行情、交易API<br>
+**适用于huobi.com & huobi.pro**<br>
+支持ETH/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC<br>
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
 * [请求说明](REST_request)<br>
@@ -15,8 +17,9 @@ ETH/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC
 * [错误代码](REST_error_code)<br>
 * [代码示例](https://github.com/huobiapi/eth-api-sample)<br>
 
-# REST行情交易API(huobi.com)
-BTC/CNY, LTC/CNY
+# REST行情交易API
+**适用于huobi.com**<br>
+支持BTC/CNY, LTC/CNY<br>
 ## REST API
 ### 简介
 * [请求过程](REST-Trade-API-Method)<br>
