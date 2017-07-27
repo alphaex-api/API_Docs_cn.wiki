@@ -3,7 +3,6 @@
 ## 订阅 KLine 数据 market.$symbol.kline.$period
 
 成功建立和 WebSocket API 的连接之后，向 Server 发送如下格式的数据来订阅数据：
-
 ```
 {
   "sub": "market.$symbol.kline.$period",
@@ -18,8 +17,7 @@
 
 **正确订阅的例子**
 
-正确订阅：
-
+正确订阅
 ```
 {
   "sub": "market.btccny.kline.1min",
@@ -27,10 +25,7 @@
 }
 ```
 
-* `"sub"` 的值为 **topic** ，请参考 `"5. topic格式"` 的 **topic 格式**
-
-订阅成功返回数据的例子：
-
+订阅成功返回数据的例子
 ```
 {
   "id": "id1",
@@ -40,8 +35,7 @@
 }
 ```
 
-之后每当 KLine 有更新时，client 会收到数据，例子：
-
+之后每当 KLine 有更新时，client 会收到数据，例子
 ```
 {
   "ch": "market.btccny.kline.1min",
@@ -59,8 +53,7 @@
 }
 ```
 
-tick 说明: 
-
+tick 说明
 ```
   "tick": {
     "id": K线id,
@@ -74,9 +67,10 @@ tick 说明:
   }
 
 ```
+
 **错误订阅的例子**
 
-错误订阅（错误的 symbol）：
+错误订阅(错误的 symbol)
 ```
 {
   "sub": "market.invalidsymbol.kline.1min",
@@ -84,7 +78,7 @@ tick 说明:
 }
 ```
 
-订阅失败返回数据的例子：
+订阅失败返回数据的例子
 ```
 {
   "id": "id2",
@@ -95,14 +89,15 @@ tick 说明:
 }
 ```
 
-错误订阅（错误的 topic）：
+错误订阅(错误的 topic)
 ```
 {
   "sub": "market.btccny.kline.3min",
   "id": "id3"
 }
 ```
-订阅失败返回数据的例子：
+
+订阅失败返回数据的例子
 ```
 {
   "id": "id3",
@@ -142,6 +137,7 @@ tick 说明:
 * from: t1 and to: t2, should satisfy 1325347200 < t1 < t2 < 2524579200.
 
 #### 请求 KLine 数据的例子
+
 ```
 {
   "req": "market.btccny.kline.1min",
@@ -149,7 +145,7 @@ tick 说明:
 }
 ```
 
-返回数据的例子：
+返回数据的例子
 ```
 {
   "rep": "market.btccny.kline.1min",
@@ -183,6 +179,7 @@ tick 说明:
 
 ## 订阅 Market Depth 数据 market.$symbol.depth.$type 
 
+成功建立和 WebSocket API 的连接之后，向 Server 发送如下格式的数据来订阅数据：
 ```
 {
   "sub": "market.$symbol.depth.$type",
@@ -197,8 +194,7 @@ tick 说明:
 
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
 
-正确订阅例子：
-
+正确订阅例子
 ```
 {
   "sub": "market.btccny.depth.step0",
@@ -206,7 +202,7 @@ tick 说明:
 }
 ```
 
-订阅成功返回数据的例子：
+订阅成功返回数据的例子
 ```
 {
   "id": "id1",
@@ -216,8 +212,7 @@ tick 说明:
 }
 ```
 
-之后每当 depth 有更新时，client 会收到数据，例子：
-
+之后每当 depth 有更新时，client 会收到数据，例子
 ```
 {
   "ch": "market.btccny.depth.step0",
@@ -238,6 +233,21 @@ tick 说明:
 }
 ```
 
+data 说明
+```
+  "data": [
+    "bids": [
+    [买1价,买1量]
+    [买2价,买2量]
+    //more data here
+    ]
+    "asks": [
+    [卖1价,卖1量]
+    [卖2价,卖2量]
+    //more data here
+    ]
+  ]
+```
 
 ## 请求 Market Depth 数据 market.$symbol.depth.$type 
 
@@ -256,22 +266,6 @@ tick 说明:
 }
 ```
 
-data 说明:
-
-```
-  "data": [
-    "bids": [
-    [买1价,买1量]
-    [买2价,买2量]
-    //more data here
-    ]
-    "asks": [
-    [卖1价,卖1量]
-    [卖2价,卖2量]
-    //more data here
-    ]
-  ]
-```
 返回数据的例子：
 ```
 {
