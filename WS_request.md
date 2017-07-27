@@ -50,7 +50,7 @@ WebSocket Server 会返回：
 ```
 注：返回的数据里面的 `"pong"` 的值为收到的 `"ping"` 的值
 
-### 5. topic 格式
+### 5. topic格式
 
 订阅数据和请求数据都要使用 `topic`，`topic` 的语法如下：
 
@@ -64,7 +64,7 @@ WebSocket Server 会返回：
 * `$symbol` 为币种，可选值： { btccny, ethcny, ltccny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc }
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
 
-### 6.请求数据(req/rep)
+### 6. 请求数据(req/rep)
 
 请求数据，仅返回一次数据
 
@@ -76,7 +76,7 @@ WebSocket Server 会返回：
   "id": "id generate by client"
 }
 ```
-* `"req"` 的值为 **topic** 请参考上面的 **topic 格式**
+* `"req"` 的值为 **topic** 请参考 `"5. topic格式"` 的 **topic 格式**
 
 **正确请求数据的例子**
 
@@ -138,7 +138,7 @@ WebSocket Server 会返回：
 ```
 
 
-### 7. 订阅数据(pub/sub) 
+### 7. 订阅数据(sub/pub) 
 
 #### 订阅数据的格式
 
@@ -159,7 +159,7 @@ WebSocket Server 会返回：
   "id": "id1"
 }
 ```
-* `"sub"` 的值为 **topic** 请参考请求说明中的 **topic 格式**
+* `"sub"` 的值为 **topic** 请参考 `"5. topic格式"` 的 **topic 格式**
 
 订阅成功返回数据的例子：
 ```
