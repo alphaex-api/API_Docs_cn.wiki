@@ -1,6 +1,6 @@
 # API Reference
 
-> 订阅数据(pub/sub) 与 取消订阅(unsub)
+## 订阅数据(pub/sub) 与 取消订阅(unsub)
 
 ### 订阅数据的格式
 
@@ -175,7 +175,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 ```
 
 
-> 请求数据(req/rep)
+## 请求数据(req/rep)
 
 请求数据，仅返回一次数据
 
@@ -248,7 +248,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 }
 ```
 
-> market.$symbol.kline.$period  请求 KLine 数据
+## market.$symbol.kline.$period  请求 KLine 数据
 
 ```
 {
@@ -311,7 +311,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 }
 ```
 
-> market.$symbol.depth.$type 请求 Market Depth 数据
+## market.$symbol.depth.$type 请求 Market Depth 数据
 
 ```
 {
@@ -365,7 +365,7 @@ data 说明:
 }
 ```
 
-> market.$symbol.trade.detail 请求 Trade Detail 数据
+## market.$symbol.trade.detail 请求 Trade Detail 数据
 
 ```
 {
@@ -414,7 +414,7 @@ data 说明:
 }
 ```
 
-> market.$symbol.detail 请求 Market Detail 数据
+## market.$symbol.detail 请求 Market Detail 数据
 
 ```
 {
