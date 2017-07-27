@@ -360,9 +360,9 @@ data 说明：
       "amount":    成交量,
       "direction": 成交方向,
       "tradeId":   成交ID,
-      "ts":        发送时间
+      "ts":        时间戳
     }
-  }
+  ]
 ```
 
 ## 请求 Trade Detail 数据 market.$symbol.trade.detail 
