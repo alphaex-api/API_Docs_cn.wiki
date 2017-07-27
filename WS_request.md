@@ -1,7 +1,7 @@
 # 订阅与请求说明
 
 
-### 访问地址
+### 1. 访问地址
 
 | 访问地址 | 适用站点 |适用交易对 |
 |----|----|----|
@@ -9,11 +9,13 @@
 | wss://be.huobi.com/ws|火币主站 huobi.com| ETH/CNY, ETC/CNY |
 | wss://api.huobi.pro/ws|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
 
-### 数据压缩
+### 2. 数据压缩
 WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用pako。（[【pako】](https://github.com/nodeca/pako) 是一个支持压缩和解压 GZIP 的库）
-### WebSocket库
+
+### 3. WebSocket库
 [【ws】](https://github.com/websockets/ws) 是 Node.js 下的 WebSocket 库。
-### 关于心跳
+
+### 4. 心跳
 WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 `ping` message，对方返回 `pong` message。
 
 WebSocket Server 发送心跳：
@@ -48,7 +50,7 @@ WebSocket Server 会返回：
 ```
 注：返回的数据里面的 `"pong"` 的值为收到的 `"ping"` 的值
 
-### topic 格式
+### 5. topic 格式
 
 订阅数据和请求数据都要使用 `topic`，`topic` 的语法如下：
 
@@ -62,7 +64,81 @@ WebSocket Server 会返回：
 * `$symbol` 为币种，可选值： { btccny, ethcny, ltccny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc }
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
 
-### 订阅数据(pub/sub) 与 取消订阅(unsub)
+### 6.请求数据(req/rep)
+
+请求数据，仅返回一次数据
+
+#### 请求数据的格式
+
+```
+{
+  "req": "topic to req",
+  "id": "id generate by client"
+}
+```
+* `"req"` 的值为 **topic** 请参考上面的 **topic 格式**
+
+**正确请求数据的例子**
+
+```
+{
+  "req": "market.btccny.kline.1min",
+  "id": "id10"
+}
+```
+
+返回数据的例子：
+```
+{
+  "status": "ok",
+  "rep": "market.btccny.kline.1min",
+  "tick": [
+    {
+      "amount": 1.6206,
+      "count":  3,
+      "id":     1494465840,
+      "open":   9887.00,
+      "close":  9885.00,
+      "low":    9885.00,
+      "high":   9887.00,
+      "vol":    16021.632026
+    },
+    {
+      "amount": 2.2124,
+      "count":  6,
+      "id":     1494465900,
+      "open":   9885.00,
+      "close":  9880.00,
+      "low":    9880.00,
+      "high":   9885.00,
+      "vol":    21859.023500
+    }
+  ]
+}
+```
+
+**错误请求数据的例子**
+
+```
+{
+  "req": "market.invalidsymbo.kline.1min",
+  "id": "id10"
+}
+```
+
+返回的错误信息的例子：
+```
+{
+  "status": "error",
+  "id": "id10",
+  "err-code": "bad-request",
+  "err-msg": "invalid topic market.invalidsymbol.trade.detail",
+  "ts": 1494483996521
+}
+```
+
+
+### 7. 订阅数据(pub/sub) 
 
 #### 订阅数据的格式
 
@@ -168,6 +244,7 @@ tick 说明:
 }
 ```
 
+### 8. 取消订阅(unsub)
 
 #### 取消订阅的格式
 
@@ -240,75 +317,3 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 ```
 
 
-### 请求数据(req/rep)
-
-请求数据，仅返回一次数据
-
-#### 请求数据的格式
-
-```
-{
-  "req": "topic to req",
-  "id": "id generate by client"
-}
-```
-* `"req"` 的值为 **topic** 请参考上面的 **topic 格式**
-
-**正确请求数据的例子**
-
-```
-{
-  "req": "market.btccny.kline.1min",
-  "id": "id10"
-}
-```
-
-返回数据的例子：
-```
-{
-  "status": "ok",
-  "rep": "market.btccny.kline.1min",
-  "tick": [
-    {
-      "amount": 1.6206,
-      "count":  3,
-      "id":     1494465840,
-      "open":   9887.00,
-      "close":  9885.00,
-      "low":    9885.00,
-      "high":   9887.00,
-      "vol":    16021.632026
-    },
-    {
-      "amount": 2.2124,
-      "count":  6,
-      "id":     1494465900,
-      "open":   9885.00,
-      "close":  9880.00,
-      "low":    9880.00,
-      "high":   9885.00,
-      "vol":    21859.023500
-    }
-  ]
-}
-```
-
-**错误请求数据的例子**
-
-```
-{
-  "req": "market.invalidsymbo.kline.1min",
-  "id": "id10"
-}
-```
-
-返回的错误信息的例子：
-```
-{
-  "status": "error",
-  "id": "id10",
-  "err-code": "bad-request",
-  "err-msg": "invalid topic market.invalidsymbol.trade.detail",
-  "ts": 1494483996521
-}
-```
