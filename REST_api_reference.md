@@ -2,13 +2,19 @@
 
 ### 行情API
 
+| 访问地址 | 适用站点 | 适用交易对 |
+|----|----|----|
+| https://be.huobi.com|火币主站 huobi.com |  ETH/CNY, ETC/CNY |
+| https://api.huobi.pro|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+
+
 #### GET /market/kline 获取最新K线数据
 
 请求参数: 
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny                                   |
+| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc |
 | period       | true  | string | KLine 类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 
 响应数据: 
@@ -81,7 +87,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny                                   |
+| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc    |
 | period       | true  | string | K线类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 | size | false | integer | 获取数量 | 150 | [1,2000] |
 
@@ -165,7 +171,7 @@ data 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny                                   |
+| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
 
 响应数据: 
 
@@ -233,7 +239,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny                                   |
+| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
 | type         | true  | string | Depth 类型          |       | step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
 
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
@@ -332,7 +338,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny      |
+| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
 
 响应数据:
 
@@ -400,7 +406,7 @@ tick 说明：
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 币种                |       | ethcny, etccny      |
+| symbol       | true  | string | 币种                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
 
  响应数据:
 
@@ -459,6 +465,11 @@ tick 说明:
 ```
 
 ### 公共API
+
+| 访问地址 | 适用站点 | 
+|----|----|
+| https://be.huobi.com|火币主站 huobi.com | 
+| https://api.huobi.pro|火币PRO huobi.pro| 
 
 ####  GET /v1/common/symbols 查询系统支持的所有交易对
 
@@ -543,6 +554,11 @@ currency list
 ```
 
 ### 用户资产API
+
+| 访问地址 | 适用站点 | 
+|----|----|
+| https://be.huobi.com/|火币主站 huobi.com| 
+| https://api.huobi.pro/|火币PRO huobi.pro| 
 
 ####  GET /v1/account/accounts 查询当前用户的所有账户
 
@@ -649,6 +665,11 @@ list字段说明
 
 ### 交易API
 
+| 访问地址 | 适用站点 | 适用交易对 |
+|----|----|----|
+| https://be.huobi.com/|火币主站 huobi.com| ETH/CNY, ETC/CNY |
+| https://api.huobi.pro/|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC |
+
 ####  POST /v1/order/orders 创建一个新的订单请求
 
 请求参数
@@ -659,7 +680,7 @@ list字段说明
 | amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
 | price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
 | source     | false | string | 订单来源                              | api  |                                          |
-| symbol     | true  | string | 交易对                               |      | ethcny, etccny                              |
+| symbol     | true  | string | 交易对                               |      | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
 | type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 响应数据:
@@ -811,7 +832,7 @@ list字段说明
 | order-id      | true | long   | 订单 ID    |                                          |
 | price         | true | string | 成交价格     |                                          |
 | source        | true | string | 订单来源     | api                                      |
-| symbol        | true | string | 交易对      | ethcny, etccny                                         |
+| symbol        | true | string | 交易对      | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
 | type          | true | string | 订单类型     | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 请求响应例子:
@@ -843,7 +864,7 @@ list字段说明
 
 | 参数名称       | 是否必须  | 类型     | 描述                     | 默认值  | 取值范围                                     |
 | ---------- | ----- | ------ | ---------------------- | ---- | ---------------------------------------- |
-| symbol     | true  | string | 交易对                    |      |ethcny, etccny                                          |
+| symbol     | true  | string | 交易对                    |      |ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
 | types      | false | string | 查询的订单类型组合，使用','分割      |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |                                          |
 | end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |                                          |
@@ -928,7 +949,7 @@ list字段说明
 | order-id      | true | long   | 订单 ID    |                                          |
 | price         | true | string | 成交价格     |                                          |
 | source        | true | string | 订单来源     | api                                      |
-| symbol        | true | string | 交易对      |ethcny, etccny                                         |
+| symbol        | true | string | 交易对      |ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
 | type          | true | string | 订单类型     | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 请求响应例子:
