@@ -3,7 +3,7 @@
 
 支持BTC/CNY, ETH/CNY, LTC/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC<br>
 * [WebSocket API简介](WS_introduction)<br>
-* [请求说明](WS_request)<br>
+* [订阅与请求说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/websocket-api-sample)<br>
