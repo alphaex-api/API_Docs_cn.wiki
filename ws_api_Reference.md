@@ -1,5 +1,11 @@
 # WebSocket API Reference
 
+| 访问地址 | 适用站点 |适用交易对 |
+|----|----|----|
+| wss://api.huobi.com/ws | 火币主站 huobi.com  | BTC/CNY, LTC/CNY |
+| wss://be.huobi.com/ws|火币主站 huobi.com| ETH/CNY, ETC/CNY |
+| wss://api.huobi.pro/ws|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+
 ## 订阅 KLine 数据 market.$symbol.kline.$period
 
 成功建立和 WebSocket API 的连接之后，向 Server 发送如下格式的数据来订阅数据：
