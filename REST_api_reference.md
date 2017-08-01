@@ -599,7 +599,7 @@ currency list
 | ---------- | ---- | ------ | --------------- | ---- | ---- |
 | account-id | true | string | 账户 ID，填在 path 中 |      |      |
 
-* 如果不知道自己的账户ID，请使用 **GET /v1/account/accounts** 查询
+* 如果不知道自己的账户ID，请使用 ```GET /v1/account/accounts``` 查询
 
 响应数据:
 
