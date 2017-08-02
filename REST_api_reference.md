@@ -6,8 +6,8 @@
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| be.huobi.com|火币主站 huobi.com |  ETH/CNY, ETC/CNY |
-| api.huobi.pro|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+| https://be.huobi.com|火币主站 huobi.com |  ETH/CNY, ETC/CNY |
+| https://api.huobi.pro|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
 
 #### GET /market/history/kline 获取K线数据
 
@@ -396,8 +396,8 @@ tick 说明:
 
 | 访问地址 | 适用站点 | 
 |----|----|
-| be.huobi.com|火币主站 huobi.com | 
-| api.huobi.pro|火币PRO huobi.pro| 
+| https://be.huobi.com|火币主站 huobi.com | 
+| https://api.huobi.pro|火币PRO huobi.pro| 
 
 ####  GET /v1/common/symbols 查询系统支持的所有交易对
 
@@ -485,8 +485,8 @@ currency list
 
 | 访问地址 | 适用站点 | 
 |----|----|
-| be.huobi.com |火币主站 huobi.com| 
-| api.huobi.pro |火币PRO huobi.pro| 
+| https://be.huobi.com |火币主站 huobi.com| 
+| https://api.huobi.pro |火币PRO huobi.pro| 
 
 ####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)
 
@@ -597,8 +597,8 @@ list字段说明
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| be.huobi.com |火币主站 huobi.com| ETH/CNY, ETC/CNY |
-| api.huobi.pro |火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC |
+| https://be.huobi.com |火币主站 huobi.com| ETH/CNY, ETC/CNY |
+| https://api.huobi.pro |火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC |
 
 ####  POST /v1/order/orders 创建一个新的订单请求
 
@@ -911,8 +911,8 @@ list字段说明
 
 | 访问地址 | 适用站点 | 
 |----|----|
-| be.huobi.com |火币主站 huobi.com|
-| api.huobi.pro |火币PRO huobi.pro|
+| https://be.huobi.com |火币主站 huobi.com|
+| https://api.huobi.pro |火币PRO huobi.pro|
 
 ####  GET /v1/dw/withdraw-virtual/addresses 查询虚拟币提现地址
 
