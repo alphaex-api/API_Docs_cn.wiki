@@ -485,8 +485,8 @@ currency list
 
 | 访问地址 | 适用站点 | 
 |----|----|
-| be.huobi.com/|火币主站 huobi.com| 
-| api.huobi.pro/|火币PRO huobi.pro| 
+| be.huobi.com |火币主站 huobi.com| 
+| api.huobi.pro |火币PRO huobi.pro| 
 
 ####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)
 
@@ -597,8 +597,8 @@ list字段说明
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| be.huobi.com/|火币主站 huobi.com| ETH/CNY, ETC/CNY |
-| api.huobi.pro/|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC |
+| be.huobi.com |火币主站 huobi.com| ETH/CNY, ETC/CNY |
+| api.huobi.pro |火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC |
 
 ####  POST /v1/order/orders 创建一个新的订单请求
 
@@ -911,8 +911,8 @@ list字段说明
 
 | 访问地址 | 适用站点 | 
 |----|----|
-| be.huobi.com/|火币主站 huobi.com|
-| api.huobi.pro/|火币PRO huobi.pro|
+| be.huobi.com |火币主站 huobi.com|
+| api.huobi.pro |火币PRO huobi.pro|
 
 ####  GET /v1/dw/withdraw-virtual/addresses 查询虚拟币提现地址
 
