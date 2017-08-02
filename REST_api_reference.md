@@ -488,7 +488,7 @@ currency list
 | https://be.huobi.com/|火币主站 huobi.com| 
 | https://api.huobi.pro/|火币PRO huobi.pro| 
 
-####  GET /v1/account/accounts 查询当前用户的所有账户
+####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)
 
 请求参数:
 
@@ -498,7 +498,7 @@ currency list
 
 | 参数名称  | 是否必须 | 数据类型   | 描述    | 取值范围                   |
 | ----- | ---- | ------ | ----- | ---------------------- |
-| id    | true | long   | 账户 ID |                        |
+| id    | true | long   | account-id |                        |
 | state | true | string | 账户状态  | working：正常, lock：账户被锁定 |
 | type  | true | string | 账户类型  | spot：现货账户              |
 
@@ -525,7 +525,7 @@ currency list
 
 | 参数名称       | 是否必须 | 类型     | 描述              | 默认值  | 取值范围 |
 | ---------- | ---- | ------ | --------------- | ---- | ---- |
-| account-id | true | string | 账户 ID，填在 path 中 |      |      |
+| account-id | true | string | account-id，填在 path 中，可用 GET /v1/account/accounts 获取 |      |      |
 
 * 如果不知道自己的账户ID，请使用 ```GET /v1/account/accounts``` 查询
 
