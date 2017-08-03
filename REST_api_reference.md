@@ -912,7 +912,7 @@ list字段说明
 | 访问地址 | 适用站点 | 
 |----|----|
 | https://be.huobi.com |火币主站 huobi.com|
-| https://api.huobi.pro |火币PRO huobi.pro|
+
 
 ####  GET /v1/dw/withdraw-virtual/addresses 查询虚拟币提现地址
 
