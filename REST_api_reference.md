@@ -275,7 +275,7 @@ tick 说明:
 | status | true | string |                                          | "ok" 或者 "error" |
 | ts     | true | number | 响应生成时间点，单位：毫秒                            |                 |
 | tick   | true | object | Trade 数据                                 |                 |
-| ch     | true | string | 数据所属的 channel，格式： market.$symbol.depth.$type |                 |
+| ch     | true | string | 数据所属的 channel，格式： market.$symbol.trade.detail |                 |
 
 tick 说明：
 
@@ -288,7 +288,7 @@ tick 说明：
         "id": 成交id,
         "price": 成交价钱,
         "amount": 成交量,
-        "direction": 成交方向,
+        "direction": 主动成交方向,
         "ts": 成交时间
       }
     ]
@@ -326,7 +326,67 @@ tick 说明：
   "err-msg": "invalid symbol"
 }
 ```
+#### GET /market/history/trade
 
+请求参数:
+
+| 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
+| ------------ | ----- | ------ | ----------------- | ----- | ----------- |
+| symbol       | true  | string | 交易对                |       | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc      |
+| size      | false  |integer| 获取交易记录的数量                |    1   | [1, 2000]      |
+
+响应数据:
+
+| 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
+| ------------ | ----- | ------ | ----------------- | ----- | ----------- |
+| status      | true  | string |                 |       | ok, error      |
+| ch     | true | string | 数据所属的 channel，格式： market.$symbol.trade.detail  |                 |
+| ts      | true  |integer| 发送时间                |        |      |
+| data     | true  | object | 成交记录               |        |      |
+
+data 说明：
+
+```
+  "data": {
+    "id": 消息id,
+    "ts": 最新成交时间,
+    "data": [
+      {
+        "id": 成交id,
+        "price": 成交价,
+        "amount": 成交量,
+        "direction": 主动成交方向,
+        "ts": 成交时间
+      }
+    ]
+  }
+```
+
+请求响应例子:
+
+```
+/* GET /market/trade?symbol=ethcny */
+{
+    "status": "ok",
+    "ch": "market.ethcny.trade.detail",
+    "ts": 1502448925216,
+    "data": [
+        {
+            "id": 31459998,
+            "ts": 1502448920106,
+            "data": [
+                {
+                    "id": 17592256642623,
+                    "amount": 0.04,
+                    "price": 1997,
+                    "direction": "buy",
+                    "ts": 1502448920106
+                }
+            ]
+        }
+    ]
+}
+```
 
 #### GET /market/detail 获取 Market Detail 24小时成交量数据
 
