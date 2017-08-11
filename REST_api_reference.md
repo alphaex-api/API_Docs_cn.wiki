@@ -326,7 +326,7 @@ tick 说明：
   "err-msg": "invalid symbol"
 }
 ```
-#### GET /market/history/trade
+#### GET /market/history/trade 批量获取最近的交易记录
 
 请求参数:
 
