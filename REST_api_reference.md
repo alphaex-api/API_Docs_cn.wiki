@@ -1016,7 +1016,7 @@ data字段说明
   }
 }
 
-/* POST /v1/dw/balance/transfer?amount=insufficient-amount */
+/* POST /v1/dw/balance/transfer {"amount": exceeded}*/
 {
   "status": "error",
   "err-code": "dw-insufficient-balance",
