@@ -964,6 +964,66 @@ list字段说明
   ]
 }
 ```
+## 资产划转API
+
+| 访问地址 | 适用资产类型 |
+|----|----|
+| https://be.huobi.com | CNY |
+| https://api.huobi.pro | BTC LTC BCC ETH ETC |
+
+####  POST /v1/dw/balance/transfer 资产划转
+
+请求参数:
+
+| 参数名称       | 是否必须 | 类型     | 描述              | 默认值  | 取值范围 |
+| ---------- | ---- | ------ | --------------- | ---- | ---- |
+| from | true | string | 转出账户 |      |   main , new, pro   |
+| to | true | string | 转入账户 |      |   main, new, pro   |
+| currency | true | string | 币种 |      |   btc, ltc, eth, etc, cny   |
+| amount | true | demical | 划转数量/金额 |      |      |
+
+响应数据: 
+
+| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围            |
+| ------ | ---- | ------ | ---------------------------------------- | --------------- |
+| status | true | string |                                          | ok, error |
+| data   | false | object | 划转记录                                 |                 |
+
+data字段说明
+
+| 参数名称     | 是否必须 | 数据类型   | 描述   | 取值范围                     |
+| -------- | ---- | ------ | ---- | ------------------------ |
+| transfer-id  | true | integer | 划转ID   |                         |
+| from  | true | string | 转出账户   | main, new, pro                         |
+| to  | true | string | 转入账户   | main, new, pro                         |
+| currency | true | string | 资产类型   |  cny, btc, ltc, eth, etc                        |
+| amount   | true | demical | 划转数量／金额   |  |
+| transfer-time  | true | integer | 划转成功的时间   |                         |
+
+请求响应例子:
+
+```
+/* POST /v1/dw/balance/transfer */
+{
+  "status": "ok",
+  "data": {
+    "transfer-id": 903,
+    "from": "new",
+    "to": "main",
+    "currency": "cny",
+    "amount": "100",
+    "transfer-time": 1502689028186
+  }
+}
+
+/* POST /v1/dw/balance/transfer?amount=insufficient-amount */
+{
+  "status": "error",
+  "err-code": "dw-insufficient-balance",
+  "err-msg": "insufficient balance, left: `100.1200`",
+  "data": null
+}
+```
 
 ## 虚拟币提现API
 
