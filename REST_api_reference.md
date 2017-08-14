@@ -996,7 +996,7 @@ data字段说明
 | transfer-id  | true | integer | 划转ID   |                         |
 | from  | true | string | 转出账户   | main, new, pro                         |
 | to  | true | string | 转入账户   | main, new, pro                         |
-| currency | true | string | 资产类型   |  cny, btc, ltc, eth, etc                        |
+| currency | true | string | 资产类型   |  cny, btc, ltc, bcc, eth, etc                        |
 | amount   | true | demical | 划转数量／金额   |  |
 | transfer-time  | true | integer | 划转成功的时间   |                         |
 
