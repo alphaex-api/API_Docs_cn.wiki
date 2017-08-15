@@ -979,7 +979,7 @@ list字段说明
 | ---------- | ---- | ------ | --------------- | ---- | ---- |
 | from | true | string | 转出账户 |      |   main , new, pro   |
 | to | true | string | 转入账户 |      |   main, new, pro   |
-| currency | true | string | 币种 |      |   btc, ltc, eth, etc, cny   |
+| currency | true | string | 币种 |      |   btc, ltc, bcc, eth, etc, cny   |
 | amount | true | demical | 划转数量/金额 |      |      |
 
 响应数据: 
