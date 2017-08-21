@@ -693,7 +693,7 @@ list字段说明
  } */
 {
   "status": "ok",
-  "data": 59378
+  "data": "59378"
 }
 ```
 
@@ -715,7 +715,7 @@ list字段说明
 
 | 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
 | ---- | ---- | ---- | ---- | ---- |
-| data | true | long | 订单号  |      |
+| data | true | string | 订单号  |      |
 
 * 创建订单后，请使用执行订单接口完成下单
 
@@ -780,7 +780,7 @@ list字段说明
 /* POST /v1/order/orders/{order-id}/submitcancel */
 {
   "status": "ok",
-  "data": 59378
+  "data": "59378"
 }
 ```
 
