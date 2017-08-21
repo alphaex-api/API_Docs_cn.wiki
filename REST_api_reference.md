@@ -732,7 +732,7 @@ list字段说明
  } */
 {
   "status": "ok",
-  "data": 59378
+  "data": "59378"
 }
 ```
 
@@ -756,7 +756,7 @@ list字段说明
 /* POST /v1/order/orders/{order-id}/place */
 {
   "status": "ok",
-  "data": 59378
+  "data": "59378"
 }
 ```
 
