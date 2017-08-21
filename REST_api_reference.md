@@ -660,7 +660,45 @@ list字段说明
 | https://be.huobi.com |火币主站 huobi.com| ETH/CNY, ETC/CNY |
 | https://api.huobi.pro |火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC |
 
-####  POST /v1/order/orders 创建一个新的订单请求
+
+#### POST /v1/order/orders/place 创建并执行一个新订单 (一步下单， 推荐使用)
+
+请求参数
+
+| 参数名称       | 是否必须  | 类型     | 描述                                | 默认值  | 取值范围                                     |
+| ----- | ----- | ------ | --------------------------------- | ---- | ---------------------------------------- |
+| account-id | true  | string | 账户 ID                             |      |                                          |
+| amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
+| price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
+| source     | false | string | 订单来源                              | api  |                                          |
+| symbol     | true  | string | 交易对                               |      | ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
+| type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
+
+响应数据:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
+| ---- | ---- | ---- | ---- | ---- |
+| data | false | string | 执行的订单ID  |      |
+
+请求响应例子:
+
+```
+/* POST /v1/order/orders/place {
+   "account-id": "100009",
+   "amount": "10.1",
+   "price": "100.1",
+   "source": "api",
+   "symbol": "ethcny",
+   "type": "buy-limit"
+ } */
+{
+  "status": "ok",
+  "data": 59378
+}
+```
+
+
+####  POST /v1/order/orders 创建一个新的订单请求 （仅创建订单，不执行下单）
 
 请求参数
 
@@ -698,7 +736,7 @@ list字段说明
 }
 ```
 
-####  POST /v1/order/orders/{order-id}/place 执行一个订单
+####  POST /v1/order/orders/{order-id}/place 执行一个订单 （仅执行已创建的订单）
 
 请求参数: 
 
@@ -1140,3 +1178,4 @@ data字段说明
   "data": 700
 }
 ```
+
