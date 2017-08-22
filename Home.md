@@ -1,7 +1,7 @@
 # WebSocket行情API<br>
  >  **适用于huobi.com & huobi.pro**<br>
 
-支持BTC/CNY, ETH/CNY, LTC/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC<br>
+支持BTC/CNY, ETH/CNY, LTC/CNY, ETC/CNY, BCC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC<br>
 * [WebSocket API简介](WS_introduction)<br>
 * [请求与订阅说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
@@ -11,7 +11,7 @@
 # 新REST行情、交易API<br>
  >  **适用于huobi.com & huobi.pro**<br>
 
-支持ETH/CNY, ETC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC<br>
+支持ETH/CNY, ETC/CNY, BCC/CNY, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC<br>
 ## REST API
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
@@ -53,3 +53,4 @@
 * 分时行情图 [`Interval`](REST-Interval)<br>
 * 实时行情图 [`Candlestick-Chart`](REST-Candlestick-Chart)<br>
 * 买卖盘和实时成交数据 [`Order-Book-and-TAS`](REST-Order-Book-and-TAS)<br>
+
