@@ -784,6 +784,51 @@ list字段说明
 }
 ```
 
+#### POST /v1/order/orders/batchcancel 批量撤销订单
+
+请求参数:
+
+| 参数名称        | 是否必须 | 类型   | 描述           | 默认值  | 取值范围 |
+| ----------- | ---- | ---- | ------------ | ---- | ---- |
+| order-ids | true | list | 撤销订单ID列表 |      |      |
+
+响应数据:
+
+| 参数名称 | 是否必须  | 数据类型 | 描述    | 取值范围 |
+| ---- | ----- | ---- | ----- | ---- |
+| data | false | map | 撤单结果 |      |
+
+请求响应例子:
+
+```
+/* POST /v1/order/orders/batchcancel */
+{
+  "order-ids": [
+    "1", "2", "3"
+  ]
+}
+
+-----
+
+{
+  "status": "ok",
+  "data": {
+    "success": [
+      "1",
+      "3"
+    ],
+    "failed": [
+      {
+        "err-msg": "记录无效",
+        "order-id": "2",
+        "err-code": "base-record-invalid"
+      }
+    ]
+  }
+}
+```
+
+
 ####  GET /v1/order/orders/{order-id} 查询某个订单详情
 
 请求参数: 
@@ -1178,5 +1223,4 @@ data字段说明
   "data": 700
 }
 ```
-
 
