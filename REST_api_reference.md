@@ -2,12 +2,13 @@
 
 ``` 请务必设置user agent为 'User-Agent': 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36' ```
 
+``` symbol 规则： 基础币种+计价币种。如BTC/USDT，symbol为btcusdt；ETH/BTC， symbol为ethbtc。以此类推```
+
 ### 行情API
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| https://be.huobi.com|火币主站 huobi.com |  ETH/CNY, ETC/CNY, BCC/CNY |
-| https://api.huobi.pro|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+| https://api.huobi.pro|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, BT1/BTC, BT2/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH  |
 
 #### GET /market/history/kline 获取K线数据
 
@@ -15,7 +16,7 @@
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc    |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth    |
 | period       | true  | string | K线类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 | size | false | integer | 获取数量 | 150 | [1,2000] |
 
@@ -99,7 +100,7 @@ data 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth   |
 
 响应数据: 
 
@@ -167,7 +168,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth   |
 | type         | true  | string | Depth 类型          |       | step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
 
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
@@ -266,7 +267,7 @@ tick 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 交易对                |       | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth  |
 
 响应数据:
 
@@ -332,7 +333,7 @@ tick 说明：
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 交易对                |       | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc      |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth      |
 | size      | false  |integer| 获取交易记录的数量                |    1   | [1, 2000]      |
 
 响应数据:
@@ -394,7 +395,7 @@ data 说明：
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
 | ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 交易对                |       | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth  |
 
  响应数据:
 
@@ -545,7 +546,6 @@ currency list
 
 | 访问地址 | 适用站点 | 
 |----|----|
-| https://be.huobi.com |火币主站 huobi.com| 
 | https://api.huobi.pro |火币PRO huobi.pro| 
 
 ####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)
@@ -657,8 +657,7 @@ list字段说明
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| https://be.huobi.com |火币主站 huobi.com| ETH/CNY, ETC/CNY, BCC/CNY |
-| https://api.huobi.pro |火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC |
+| https://api.huobi.pro |火币PRO huobi.pro| btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth |
 
 
 #### POST /v1/order/orders/place 创建并执行一个新订单 (一步下单， 推荐使用)
@@ -671,7 +670,7 @@ list字段说明
 | amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
 | price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
 | source     | false | string | 订单来源                              | api  |                                          |
-| symbol     | true  | string | 交易对                               |      | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
+| symbol     | true  | string | 交易对                               |      | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth   |
 | type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 响应数据:
@@ -708,7 +707,7 @@ list字段说明
 | amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
 | price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
 | source     | false | string | 订单来源                              | api  |                                          |
-| symbol     | true  | string | 交易对                               |      | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc   |
+| symbol     | true  | string | 交易对                               |      | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth   |
 | type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 响应数据:
@@ -853,7 +852,7 @@ list字段说明
 | price             | true  | string | 订单价格              |                                          |
 | source            | true  | string | 订单来源              | api                                      |
 | state             | true  | string | 订单状态              | pre-submitted 准备提交, submitting , submitted 已提交, partial-filled 部分成交, partial-canceled 部分成交撤销, filled 完全成交, canceled 已撤销 |
-| symbol            | true  | string | 交易对               |                                          |
+| symbol            | true  | string | 交易对               | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth |
 | type              | true  | string | 订单类型              | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 
@@ -905,7 +904,7 @@ list字段说明
 | order-id      | true | long   | 订单 ID    |                                          |
 | price         | true | string | 成交价格     |                                          |
 | source        | true | string | 订单来源     | api                                      |
-| symbol        | true | string | 交易对      | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
+| symbol        | true | string | 交易对      | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth  |
 | type          | true | string | 订单类型     | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 请求响应例子:
@@ -937,7 +936,7 @@ list字段说明
 
 | 参数名称       | 是否必须  | 类型     | 描述                     | 默认值  | 取值范围                                     |
 | ---------- | ----- | ------ | ---------------------- | ---- | ---------------------------------------- |
-| symbol     | true  | string | 交易对                    |      |ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
+| symbol     | true  | string | 交易对                    |      |btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth  |
 | types      | false | string | 查询的订单类型组合，使用','分割      |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |                                          |
 | end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |                                          |
@@ -962,7 +961,7 @@ list字段说明
 | price             | true  | string | 订单价格              |                                          |
 | source            | true  | string | 订单来源              | api                                      |
 | state             | true  | string | 订单状态              | pre-submitted 准备提交, submitting , submitted 已提交, partial-filled 部分成交, partial-canceled 部分成交撤销, filled 完全成交, canceled 已撤销 |
-| symbol            | true  | string | 交易对               |                                          |
+| symbol            | true  | string | 交易对               | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth |
 | type              | true  | string | 订单类型              | submit-cancel：已提交撤单申请  ,buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 
@@ -1002,7 +1001,7 @@ list字段说明
 
 | 参数名称       | 是否必须  | 类型     | 描述                     | 默认值  | 取值范围                                     |
 | ---------- | ----- | ------ | ---------------------- | ---- | ---------------------------------------- |
-| symbol     | true  | string | 交易对                    |      |                                          |
+| symbol     | true  | string | 交易对                    | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth |                                          |
 | types      | false | string | 查询的订单类型组合，使用','分割      |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |                                          |
 | end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |                                          |
@@ -1022,7 +1021,7 @@ list字段说明
 | order-id      | true | long   | 订单 ID    |                                          |
 | price         | true | string | 成交价格     |                                          |
 | source        | true | string | 订单来源     | api                                      |
-| symbol        | true | string | 交易对      |ethcny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
+| symbol        | true | string | 交易对      | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, bt1btc, bt2btc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth  |
 | type          | true | string | 订单类型     | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
 请求响应例子:
@@ -1051,7 +1050,6 @@ list字段说明
 
 | 访问地址 | 适用资产类型 |
 |----|----|
-| https://be.huobi.com | CNY |
 | https://api.huobi.pro | BTC LTC BCC ETH ETC |
 
 ####  POST /v1/dw/balance/transfer 资产划转
@@ -1110,52 +1108,23 @@ data字段说明
 
 ## 虚拟币提现API
 
-> **仅支持提现到【安全地址】**
+> **仅支持提现到【Pro站的提币地址列表中的提币地址】**
 
 | 访问地址 | 适用站点 | 
 |----|----|
-| https://be.huobi.com |火币主站 huobi.com|
+| https://api.huobi.pro |火币Pro|
 
 
-####  GET /v1/dw/withdraw-virtual/addresses 查询虚拟币提现地址
-
-请求参数:
-
-| 参数名称     | 是否必须 | 类型     | 描述   | 默认值  | 取值范围 |
-| -------- | ---- | ------ | ---- | ---- | ---- |
-| currency | true | string | 币种   |      | eth, etc     |
-
-响应数据: 
-
-| 参数名称 | 是否必须  | 数据类型 | 描述     | 取值范围 |
-| ---- | ----- | ---- | ------ | ---- |
-| data | false | list | 提现地址集合 |      |
-
-请求响应例子:
-
-```
-/* GET /v1/dw/withdraw-virtual/addresses */
-{
-  "status": "ok",
-  "data": [
-    {
-      "id": 190,
-      "address": "fa3f6acf7f33273e09318c0a3f8dfaddc63d9b47",
-      "level": "default",
-      "alias": "1000eth"
-    }
-  ]
-}
-```
-
-####  POST /v1/dw/withdraw-virtual/create 申请提现虚拟币
+####  POST /v1/dw/withdraw/api/create 申请提现虚拟币
 
 请求参数:
 
 | 参数名称       | 是否必须 | 类型     | 描述     | 默认值  | 取值范围 |
 | ---------- | ---- | ------ | ------ | ---- | ---- |
-| address-id | true | long   | 提现地址ID |      |      |
+| address | true | string   | 提现地址 |      |      |
 | amount     | true | string | 提币数量   |      |      |
+| currency | true | string | 资产类型   |   |  btc, ltc, bcc, eth, etc ...(火币Pro支持的币种) |
+| fee     | false | string | 转账手续费  |      |      |
 
 响应数据: 
 
@@ -1166,34 +1135,13 @@ data字段说明
 请求响应例子:
 
 ```
-/* POST /v1/dw/withdraw-virtual/create {
-   "address-id": "190",
-   "amount": "10.1"
- } */
+/* POST /v1/dw/withdraw-virtual/create*/
 {
-  "status": "ok",
-  "data": 700
+  "address": "0xde709f2102306220921060314715629080e2fb77",
+  "amount": "0.05",
+  "currency": "eth",
+  "fee": "0.01"
 }
-```
-
-####  POST /v1/dw/withdraw-virtual/{withdraw-id}/place 确认申请虚拟币提现
-
-请求参数:
-
-| 参数名称        | 是否必须 | 类型   | 描述           | 默认值  | 取值范围 |
-| ----------- | ---- | ---- | ------------ | ---- | ---- |
-| withdraw-id | true | long | 提现ID，填在path中 |      |      |
-
-响应数据: 
-
-| 参数名称 | 是否必须  | 数据类型 | 描述   | 取值范围 |
-| ---- | ----- | ---- | ---- | ---- |
-| data | false | long | 提现ID |      |
-
-请求响应例子:
-
-```
-/* POST /v1/dw/withdraw-virtual/{withdraw-id}/place */
 {
   "status": "ok",
   "data": 700
