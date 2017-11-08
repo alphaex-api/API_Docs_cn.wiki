@@ -1,5 +1,5 @@
 # WebSocket行情API<br>
- >  **适用于huobi.com & huobi.pro**<br>
+ >  **适用于 huobi.pro**<br>
 
 支持 BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, BT1/BTC, BT2/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH <br>
 * [WebSocket API简介](WS_introduction)<br>
@@ -8,8 +8,8 @@
 * [错误代码](WS_error_code)<br>
 * [代码示例](https://github.com/huobiapi/websocket-api-sample)<br>
 
-# 新REST行情、交易API<br>
- >  **适用于huobi.com & huobi.pro**<br>
+# REST行情、交易API<br>
+ >  **适用于 huobi.pro**<br>
 
 支持 BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, BT1/BTC, BT2/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH <br>
 ## REST API
