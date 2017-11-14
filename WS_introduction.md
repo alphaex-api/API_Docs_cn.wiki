@@ -9,8 +9,6 @@ WebSocket协议是基于TCP的一种新的网络协议。它实现了客户端�
 
 以上 WebSocket 协议带来的优点使得其十分适用于数字货币行情和交易这种实时性强的接口。
 
- - ETH/CNY、ETC/CNY Websocket行情请求地址为：wss://be.huobi.com/ws
- - BTC/CNY、LTC/CNY Websocket行情请求地址为：wss://api.huobi.com/ws
  - ETH/BTC、LTC/BTC、ETC/BTC、BCC/BTC 行情请求地址为：wss://api.huobi.pro/ws
 
-WebSocket 只支持行情查询，交易接口将在后续提供。在使用中如果遇到问题，请加技术讨论 QQ 群: 火币网API交流群(1) 374837782(已满) 火币网API交流群(2) 339350262，我们将尽力帮您答疑解惑。
+WebSocket 只支持行情查询，交易接口将在后续提供。在使用中如果遇到问题，请加技术讨论 QQ 群: 火币网API交流群(2) 339350262，我们将尽力帮您答疑解惑（加群时请注明uid和编程语言）。
