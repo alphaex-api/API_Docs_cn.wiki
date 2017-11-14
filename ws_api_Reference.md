@@ -2,8 +2,6 @@
 
 | 访问地址 | 适用站点 |适用交易对 |
 |----|----|----|
-| wss://api.huobi.com/ws | 火币主站 huobi.com  | BTC/CNY, LTC/CNY |
-| wss://be.huobi.com/ws|火币主站 huobi.com| ETH/CNY, ETC/CNY , BCC/CNY |
 | wss://api.huobi.pro/ws|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
 
 ## 订阅 KLine 数据 market.$symbol.kline.$period
@@ -18,7 +16,7 @@
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | btccny, ethcny, ltccny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc |
+| symbol       | true  | string | 交易对                |       | ethbtc, ltcbtc, etcbtc, bccbtc...... |
 | period       | true  | string | K线周期          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 
 **正确订阅的例子**
@@ -26,7 +24,7 @@
 正确订阅
 ```
 {
-  "sub": "market.btccny.kline.1min",
+  "sub": "market.btcusdt.kline.1min",
   "id": "id1"
 }
 ```
@@ -36,7 +34,7 @@
 {
   "id": "id1",
   "status": "ok",
-  "subbed": "market.btccny.kline.1min",
+  "subbed": "market.btcusdt.kline.1min",
   "ts": 1489474081631
 }
 ```
@@ -44,7 +42,7 @@
 之后每当 KLine 有更新时，client 会收到数据，例子
 ```
 {
-  "ch": "market.btccny.kline.1min",
+  "ch": "market.btcusdt.kline.1min",
   "ts": 1489474082831,
   "tick": {
     "id": 1489464480,
@@ -98,7 +96,7 @@ tick 说明
 错误订阅(错误的 topic)
 ```
 {
-  "sub": "market.btccny.kline.3min",
+  "sub": "market.btcusdt.kline.3min",
   "id": "id3"
 }
 ```
@@ -109,7 +107,7 @@ tick 说明
   "id": "id3",
   "status": "error",
   "err-code": "bad-request",
-  "err-msg": "invalid topic market.btccny.kline.3min",
+  "err-msg": "invalid topic market.btcusdt.kline.3min",
   "ts": 1494310283622
 }
 ```
@@ -127,7 +125,7 @@ tick 说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | btccny, ethcny, ltccny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc |
 | period       | true  | string | K线周期          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 
 `[t1, t5]`
@@ -146,7 +144,7 @@ tick 说明
 
 ```
 {
-  "req": "market.btccny.kline.1min",
+  "req": "market.btcusdt.kline.1min",
   "id": "id10"
 }
 ```
@@ -154,7 +152,7 @@ tick 说明
 返回数据的例子
 ```
 {
-  "rep": "market.btccny.kline.1min",
+  "rep": "market.btcusdt.kline.1min",
   "status": "ok",
   "id": "id10",
   "tick": [
@@ -195,7 +193,7 @@ tick 说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | btccny, ethcny, ltccny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc |
 | type         | true  | string | Depth 类型          |       | step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
 
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
@@ -203,7 +201,7 @@ tick 说明
 正确订阅例子
 ```
 {
-  "sub": "market.btccny.depth.step0",
+  "sub": "market.btcusdt.depth.step0",
   "id": "id1"
 }
 ```
@@ -213,7 +211,7 @@ tick 说明
 {
   "id": "id1",
   "status": "ok",
-  "subbed": "market.btccny.depth.step0",
+  "subbed": "market.btcusdt.depth.step0",
   "ts": 1489474081631
 }
 ```
@@ -221,7 +219,7 @@ tick 说明
 之后每当 depth 有更新时，client 会收到数据，例子
 ```
 {
-  "ch": "market.btccny.depth.step0",
+  "ch": "market.btcusdt.depth.step0",
   "ts": 1489474082831,
   "data": [
     "bids": [
@@ -267,7 +265,7 @@ data 说明
 #### 请求 Market Depth 数据的例子
 ```
 {
-  "req": "market.btccny.depth.step0",
+  "req": "market.btcusdt.depth.step0",
   "id": "id10"
 }
 ```
@@ -275,7 +273,7 @@ data 说明
 返回数据的例子：
 ```
 {
-  "rep": "market.btccny.depth.step0",
+  "rep": "market.btcusdt.depth.step0",
   "status": "ok",
   "id": "id10",
   "data": [
@@ -304,13 +302,13 @@ data 说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       |btccny, ethcny, ltccny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc |
+| symbol       | true  | string | 交易对                |       |btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc |
 
 正确订阅例子：
 
 ```
 {
-  "sub": "market.btccny.trade.detail",
+  "sub": "market.btcusdt.trade.detail",
   "id": "id1"
 }
 ```
@@ -320,7 +318,7 @@ data 说明
 {
   "id": "id1",
   "status": "ok",
-  "subbed": "market.btccny.trade.detail",
+  "subbed": "market.btcusdt.trade.detail",
   "ts": 1489474081631
 }
 ```
@@ -329,7 +327,7 @@ data 说明
 
 ```
 {
-  "ch": "market.btccny.trade.detail",
+  "ch": "market.btcusdt.trade.detail",
   "ts": 1489474082831,
   "data": [
     {
@@ -385,7 +383,7 @@ data 说明：
 #### 请求 Trade Detail 数据的例子
 ```
 {
-  "req": "market.btccny.trade.detail",
+  "req": "market.btcusdt.trade.detail",
   "id": "id11"
 }
 ```
@@ -393,7 +391,7 @@ data 说明：
 返回数据的例子：
 ```
 {
-  "rep": "market.btccny.trade.detail",
+  "rep": "market.btcusdt.trade.detail",
   "status": "ok",
   "id": "id11",
   "data": [
@@ -434,7 +432,7 @@ data 说明：
 
 ```
 {
-  "req": "market.btccny.detail",
+  "req": "market.btcusdt.detail",
   "id": "id12"
 }
 ```
@@ -442,7 +440,7 @@ data 说明：
 返回数据的例子：
 ```
 {
-  "rep": "market.btccny.detail",
+  "rep": "market.btcusdt.detail",
   "status": "ok",
   "id": "id12",
   "tick": {
