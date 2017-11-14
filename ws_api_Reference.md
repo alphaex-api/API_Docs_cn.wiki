@@ -2,7 +2,7 @@
 
 | 访问地址 | 适用站点 |适用交易对 |
 |----|----|----|
-| wss://api.huobi.pro/ws|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+| wss://api.huobi.pro/ws|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC, AST/BTC, RCN/BTC, OMG/BTC |
 
 ## 订阅 KLine 数据 market.$symbol.kline.$period
 
