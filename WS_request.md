@@ -5,8 +5,6 @@
 
 | 访问地址 | 适用站点 |适用交易对 |
 |----|----|----|
-| wss://api.huobi.com/ws | 火币主站 huobi.com  | BTC/CNY, LTC/CNY |
-| wss://be.huobi.com/ws|火币主站 huobi.com| ETH/CNY, ETC/CNY |
 | wss://api.huobi.pro/ws|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
 
 ### 2. 数据压缩
@@ -61,7 +59,7 @@ WebSocket Server 会返回：
 | Trade Detail  | market.$symbol.trade.detail  |                                          |
 | Market Detail | market.$symbol.detail        |                                          |
 
-* `$symbol` 为币种，可选值： { btccny, ethcny, ltccny, etccny, ethbtc, ltcbtc, etcbtc, bccbtc }
+* `$symbol` 为币种，可选值： { ethbtc, ltcbtc, etcbtc, bccbtc...... }
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
 
 ### 6. 请求数据(req/rep)
