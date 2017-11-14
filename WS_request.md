@@ -80,7 +80,7 @@ WebSocket Server 会返回：
 
 ```
 {
-  "req": "market.btccny.kline.1min",
+  "req": "market.btcusdt.kline.1min",
   "id": "id10"
 }
 ```
@@ -89,7 +89,7 @@ WebSocket Server 会返回：
 ```
 {
   "status": "ok",
-  "rep": "market.btccny.kline.1min",
+  "rep": "market.btcusdt.kline.1min",
   "tick": [
     {
       "amount": 1.6206,
@@ -153,7 +153,7 @@ WebSocket Server 会返回：
 正确订阅：
 ```
 {
-  "sub": "market.btccny.kline.1min",
+  "sub": "market.btcusdt.kline.1min",
   "id": "id1"
 }
 ```
@@ -164,7 +164,7 @@ WebSocket Server 会返回：
 {
   "id": "id1",
   "status": "ok",
-  "subbed": "market.btccny.kline.1min",
+  "subbed": "market.btcusdt.kline.1min",
   "ts": 1489474081631
 }
 ```
@@ -172,7 +172,7 @@ WebSocket Server 会返回：
 之后每当 KLine 有更新时，client 会收到数据，例子：
 ```
 {
-  "ch": "market.btccny.kline.1min",
+  "ch": "market.btcusdt.kline.1min",
   "ts": 1489474082831,
   "tick": {
     "id": 1489464480,
@@ -227,7 +227,7 @@ tick 说明:
 错误订阅（错误的 topic）：
 ```
 {
-  "sub": "market.btccny.kline.3min",
+  "sub": "market.btcusdt.kline.3min",
   "id": "id3"
 }
 ```
@@ -237,7 +237,7 @@ tick 说明:
   "id": "id3",
   "status": "error",
   "err-code": "bad-request",
-  "err-msg": "invalid topic market.btccny.kline.3min",
+  "err-msg": "invalid topic market.btcusdt.kline.3min",
   "ts": 1494310283622
 }
 ```
@@ -260,7 +260,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 正确取消订阅的例子：
 ```
 {
-  "unsub": "market.btccny.trade.detail",
+  "unsub": "market.btcusdt.trade.detail",
   "id": "id4"
 }
 ```
@@ -270,7 +270,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 {
   "id": "id4",
   "status": "ok",
-  "unsubbed": "market.btccny.trade.detail",
+  "unsubbed": "market.btcusdt.trade.detail",
   "ts" 1494326028889
 }
 ```
@@ -280,7 +280,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 错误取消订阅的例子（取消订阅一个尚未订阅的 topic）：
 ```
 {
-  "unsub": "market.btccny.trade.detail",
+  "unsub": "market.btcusdt.trade.detail",
   "id": "id5"
 }
 ```
@@ -291,7 +291,7 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
   "id": "id5",
   "status": "error",
   "err-code": "bad-request",
-  "err-msg": "unsub with not subbed topic market.btccny.trade.detail",
+  "err-msg": "unsub with not subbed topic market.btcusdt.trade.detail",
   "ts": 1494326217428
 }
 ```
