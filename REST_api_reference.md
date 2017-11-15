@@ -777,7 +777,7 @@ list字段说明
 ```
 /* POST /v1/order/orders/{order-id}/submitcancel */
 {
-  "status": "ok",
+  "status": "ok",//注意，返回OK表示撤单请求成功。订单是否撤销成功请调用订单查询接口查询该订单状态
   "data": "59378"
 }
 ```
