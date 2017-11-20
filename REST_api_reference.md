@@ -49,10 +49,10 @@ data 说明:
 请求响应示例: 
 
 ```
-/* GET /market/history/kline?period=1day&size=200&symbol=ethcny */
+/* GET /market/history/kline?period=1day&size=200&symbol=btcusdt */
 {
   "status": "ok",
-  "ch": "market.ethcny.kline.1day",
+  "ch": "market.btcusdt.kline.1day",
   "ts": 1499223904680,
   “Data”: [
 {
@@ -69,7 +69,7 @@ data 说明:
 ]
 }
 
-/* GET /market/history/kline?period=not-exist&size=200&symbol=ethcny */
+/* GET /market/history/kline?period=not-exist&size=200&symbol=ethusdt */
 {
   "ts": 1490758171271,
   "status": "error",
@@ -77,7 +77,7 @@ data 说明:
   "err-msg": "invalid period"
 }
 
-/* GET /market/history/kline?period=1day&size=not-exist&symbol=ethcny */
+/* GET /market/history/kline?period=1day&size=not-exist&symbol=ethusdt */
 {
   "ts": 1490758221221,
   "status": "error",
@@ -132,10 +132,10 @@ tick 说明:
 请求响应示例: 
 
 ```
-/* GET /market/detail/merged?symbol=ethcny */
+/* GET /market/detail/merged?symbol=ethusdt */
 {
 "status":"ok",
-"ch":"market.ethcny.detail.merged",
+"ch":"market.ethusdt.detail.merged",
 "ts":1499225276950,
 "tick":{
   "id":1499225271,
@@ -196,10 +196,10 @@ tick 说明:
 请求响应示例:
 
 ```
-/* GET /market/depth?symbol=ethcny&type=step1 */
+/* GET /market/depth?symbol=ethusdt&type=step1 */
 {
   "status": "ok",
-  "ch": "market.btccny.depth.step1",
+  "ch": "market.btcusdt.depth.step1",
   "ts": 1489472598812,
   "tick": {
     "id": 1489464585407,
@@ -251,7 +251,7 @@ tick 说明:
   }
 }
 
-/* GET /market/depth?symbol=ethcny&type=not-exist */
+/* GET /market/depth?symbol=ethusdt&type=not-exist */
 {
   "ts": 1490759358099,
   "status": "error",
@@ -299,10 +299,10 @@ tick 说明：
 请求响应例子:
 
 ```
-/* GET /market/trade?symbol=ethcny */
+/* GET /market/trade?symbol=ethusdt */
 {
   "status": "ok",
-  "ch": "market.btccny.trade.detail",
+  "ch": "market.btcusdt.trade.detail",
   "ts": 1489473346905,
   "tick": {
     "id": 600848670,
@@ -366,10 +366,10 @@ data 说明：
 请求响应例子:
 
 ```
-/* GET /market/trade?symbol=ethcny */
+/* GET /market/trade?symbol=ethusdt */
 {
     "status": "ok",
-    "ch": "market.ethcny.trade.detail",
+    "ch": "market.ethusdt.trade.detail",
     "ts": 1502448925216,
     "data": [
         {
@@ -426,10 +426,10 @@ tick 说明:
 请求响应例子
 
 ```
-/* GET /market/detail?symbol=ethcny */
+/* GET /market/detail?symbol=ethusdt */
 {
   "status": "ok",
-  "ch": "market.btccny.detail",
+  "ch": "market.btcusdt.detail",
   "ts": 1489473538996,
   "tick": {
     "amount": 4316.4346,
@@ -481,13 +481,13 @@ tick 说明:
   "data": [
     {
       "base-currency": "eth",
-      "quote-currency": "cny",
-      "symbol": "ethcny"
+      "quote-currency": "usdt",
+      "symbol": "ethusdt"
     }
     {
       "base-currency": "etc",
-      "quote-currency": "cny",
-      "symbol": "etccny"
+      "quote-currency": "usdt",
+      "symbol": "etcusdt"
     }
   ]
 }
@@ -512,7 +512,7 @@ currency list
 {
   "status": "ok",
   "data": [
-    "cny",
+    "usdt",
     "eth",
     "etc"
   ]
@@ -617,12 +617,12 @@ list字段说明
     "state": "working",
     "list": [
       {
-        "currency": "cny",
+        "currency": "usdt",
         "type": "trade",
         "balance": "500009195917.4362872650"
       },
       {
-        "currency": "cny",
+        "currency": "usdt",
         "type": "frozen",
         "balance": "328048.1199920000"
       },
@@ -686,7 +686,7 @@ list字段说明
    "amount": "10.1",
    "price": "100.1",
    "source": "api",
-   "symbol": "ethcny",
+   "symbol": "ethusdt",
    "type": "buy-limit"
  } */
 {
@@ -725,7 +725,7 @@ list字段说明
    "amount": "10.1",
    "price": "100.1",
    "source": "api",
-   "symbol": "ethcny",
+   "symbol": "ethusdt",
    "type": "buy-limit"
  } */
 {
@@ -863,7 +863,7 @@ list字段说明
   "status": "ok",
   "data": {
     "id": 59378,
-    "symbol": "ethcny",
+    "symbol": "ethusdt",
     "account-id": 100009,
     "amount": "10.1000000000",
     "price": "100.1000000000",
@@ -917,7 +917,7 @@ list字段说明
       "id": 29553,
       "order-id": 59378,
       "match-id": 59335,
-      "symbol": "ethcny",
+      "symbol": "ethusdt",
       "type": "buy-limit",
       "source": "api",
       "price": "100.1000000000",
@@ -973,7 +973,7 @@ list字段说明
   "data": [
     {
       "id": 59378,
-      "symbol": "ethcny",
+      "symbol": "ethusdt",
       "account-id": 100009,
       "amount": "10.1000000000",
       "price": "100.1000000000",
@@ -1034,7 +1034,7 @@ list字段说明
       "id": 29555,
       "order-id": 59378,
       "match-id": 59335,
-      "symbol": "ethcny",
+      "symbol": "ethusdt",
       "type": "buy-limit",
       "source": "api",
       "price": "100.1000000000",
@@ -1059,7 +1059,7 @@ list字段说明
 | ---------- | ---- | ------ | --------------- | ---- | ---- |
 | from | true | string | 转出账户 |      |   main , new, pro   |
 | to | true | string | 转入账户 |      |   main, new, pro   |
-| currency | true | string | 币种 |      |   btc, ltc, bcc, eth, etc, cny   |
+| currency | true | string | 币种 |      |   btc, ltc, bcc, eth, etc, usdt   |
 | amount | true | demical | 划转数量/金额 |      |      |
 
 响应数据: 
@@ -1076,7 +1076,7 @@ data字段说明
 | transfer-id  | true | integer | 划转ID   |                         |
 | from  | true | string | 转出账户   | main, new, pro                         |
 | to  | true | string | 转入账户   | main, new, pro                         |
-| currency | true | string | 资产类型   |  cny, btc, ltc, bcc, eth, etc                        |
+| currency | true | string | 资产类型   |  usdt, btc, ltc, bcc, eth, etc                        |
 | amount   | true | demical | 划转数量／金额   |  |
 | transfer-time  | true | integer | 划转成功的时间   |                         |
 
@@ -1090,7 +1090,7 @@ data字段说明
     "transfer-id": 903,
     "from": "new",
     "to": "main",
-    "currency": "cny",
+    "currency": "usdt",
     "amount": "100",
     "transfer-time": 1502689028186
   }
