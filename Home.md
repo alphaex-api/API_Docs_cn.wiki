@@ -1,3 +1,5 @@
+目前申请apikey请暂时在huobi.com-安全中心中申请。
+
 # WebSocket行情API<br>
  >  **适用于 huobi.pro**<br>
 
