@@ -4,8 +4,6 @@
 
 | 访问地址 | 适用站点 | 适用功能 | 适用交易对 |
 |----|----|----|----|
-| https://be.huobi.com/market|火币主站 huobi.com | 行情 | ETH/CNY, ETC/CNY |
-| https://be.huobi.com/v1|火币主站 huobi.com| 交易、提币 | 同上 |
 | https://api.huobi.pro/market|火币PRO huobi.pro| 行情 | ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
 | https://api.huobi.pro/v1|火币PRO huobi.pro| 交易 | 同上  |
 
