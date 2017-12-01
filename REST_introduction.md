@@ -4,7 +4,7 @@
 
 | 访问地址 | 适用站点 | 适用功能 | 适用交易对 |
 |----|----|----|----|
-| https://api.huobi.pro/market|火币PRO huobi.pro| 行情 | ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+| https://api.huobi.pro/market|火币PRO huobi.pro| 行情 | ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC等Pro站支持的交易对  |
 | https://api.huobi.pro/v1|火币PRO huobi.pro| 交易 | 同上  |
 
 通过API可以实现以下功能：
