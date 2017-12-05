@@ -1045,7 +1045,7 @@ list字段说明
   ]
 }
 ```
-## 资产划转API
+## 资产划转API(暂停使用)
 
 | 访问地址 | 适用资产类型 |
 |----|----|
@@ -1124,7 +1124,7 @@ data字段说明
 | amount     | true | string | 提币数量   |      |      |
 | currency | true | string | 资产类型   |   |  btc, ltc, bcc, eth, etc ...(火币Pro支持的币种) |
 | fee     | false | string | 转账手续费  |      |      |
-| addr-tag|false | string | 虚拟币共享地址tag，XRP币特有 |  | 格式,"123"类的整数|
+| addr-tag|false | string | 虚拟币共享地址tag，XRP特有 |  | 格式,"123"类的整数|
 
 响应数据: 
 
