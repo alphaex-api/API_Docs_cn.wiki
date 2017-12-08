@@ -9,7 +9,7 @@
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| https://api.huobi.pro|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH等  |
+| https://api.huobi.pro|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH等火币Pro站交易中的交易对  |
 
 #### GET /market/history/kline 获取K线数据
 
@@ -657,7 +657,7 @@ list字段说明
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| https://api.huobi.pro |火币PRO huobi.pro| btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth |
+| https://api.huobi.pro |火币PRO huobi.pro| btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth等火币Pro站交易中的交易对 |
 
 
 #### POST /v1/order/orders/place 创建并执行一个新订单 (一步下单， 推荐使用)
