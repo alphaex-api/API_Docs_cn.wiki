@@ -660,7 +660,7 @@ list字段说明
 | https://api.huobi.pro |火币PRO huobi.pro| btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth等火币Pro站交易中的交易对 |
 
 
-#### POST /v1/order/orders/place 创建并执行一个新订单 (一步下单， 推荐使用)
+#### POST /v1/order/orders/place 创建并执行一个新订单
 
 请求参数
 
@@ -669,7 +669,7 @@ list字段说明
 | account-id | true  | string | 账户 ID                             |      |                                          |
 | amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
 | price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
-| source     | false | string | 订单来源                              | api  |                                          |
+| source     | false | string | 订单来源                              | api，如果使用借贷资产交易，请填写‘margin-api’ |                                          |
 | symbol     | true  | string | 交易对                               |      | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth   |
 | type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 
@@ -696,68 +696,6 @@ list字段说明
 }
 ```
 
-
-####  POST /v1/order/orders 创建一个新的订单请求 （仅创建订单，不执行下单）
-
-请求参数
-
-| 参数名称       | 是否必须  | 类型     | 描述                                | 默认值  | 取值范围                                     |
-| ---------- | ----- | ------ | --------------------------------- | ---- | ---------------------------------------- |
-| account-id | true  | string | 账户 ID                             |      |                                          |
-| amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
-| price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
-| source     | false | string | 订单来源                              | api  |                                          |
-| symbol     | true  | string | 交易对                               |      | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth   |
-| type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
-
-响应数据:
-
-| 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
-| ---- | ---- | ---- | ---- | ---- |
-| data | true | long | 订单号  |      |
-
-* 创建订单后，请使用执行订单接口完成下单
-
-请求响应例子:
-
-```
-/* POST /v1/order/orders {
-   "account-id": "100009",
-   "amount": "10.1",
-   "price": "100.1",
-   "source": "api",
-   "symbol": "ethusdt",
-   "type": "buy-limit"
- } */
-{
-  "status": "ok",
-  "data": 59378
-}
-```
-
-####  POST /v1/order/orders/{order-id}/place 执行一个订单 （仅执行已创建的订单）
-
-请求参数: 
-
-| 参数名称     | 是否必须 | 类型     | 描述            | 默认值  | 取值范围 |
-| -------- | ---- | ------ | ------------- | ---- | ---- |
-| order-id | true | string | 订单ID ，填在path中 |      |      |
-
-响应数据: 
-
-| 参数名称 | 是否必须  | 数据类型   | 描述       | 取值范围 |
-| ---- | ----- | ------ | -------- | ---- |
-| data | false | string | 执行的订单 ID |      |
-
-请求响应例子:
-
-```
-/* POST /v1/order/orders/{order-id}/place */
-{
-  "status": "ok",
-  "data": "59378"
-}
-```
 
 ####  POST /v1/order/orders/{order-id}/submitcancel  申请撤销一个订单请求
 
@@ -1046,6 +984,277 @@ list字段说明
   ]
 }
 ```
+
+## 借贷交易API （重要：如果使用借贷资产交易，请在下单接口/v1/order/orders/place请求参数source中填写‘margin-api’）
+
+| 访问地址 | 适用站点 | 适用交易对 |
+|----|----|----|
+| https://api.huobi.pro |火币PRO huobi.pro| usdt交易区除btc外币种 |
+
+
+#### POST /v1/dw/transfer-in/margin  现货账户划入至借贷账户
+#### POST /v1/dw/transfer-out/margin  借贷账户划出至现货账户
+
+请求参数
+
+| 参数名称       | 是否必须  | 类型     | 描述     | 默认值  | 取值范围 |
+| ----- | ----- | ------ | ----- | ---- | -------- |
+| symbol | true  | string | 交易对   |      |      |
+| currency  | true  | string | 币种 |      |                                          |
+| amount      | true | string | 金额       |      |               |
+
+
+响应数据:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
+| ---- | ---- | ---- | ---- | ---- |
+| data | true | long | 划转ID  |      |
+
+请求响应例子:
+
+```
+/* POST /v1/dw/transfer-in/margin 
+{
+  "symbol": "ethusdt",
+  "currency": "eth",
+  "amount": "1.0"
+} */
+{
+  "status": "ok",
+  "data": 1000
+}
+```
+
+
+#### POST /v1/margin/orders 申请借贷
+
+请求参数
+
+| 参数名称       | 是否必须  | 类型     | 描述                                | 默认值  | 取值范围                                     |
+| ----- | ----- | ------ | --------------------------------- | ---- | ---------------------------------------- |
+| symbol | true  | string | 交易对   |      |      |
+| currency  | true  | string | 币种 |      |                                          |
+| amount      | true | string | 金额       |      |               |
+
+
+响应数据:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
+| ---- | ---- | ---- | ---- | ---- |
+| data | true | long | 订单号  |      |
+
+请求响应例子:
+
+```
+/* POST /v1/margin/orders {
+   "amount": "10.1",
+   "symbol": "ethusdt",
+   "currency": "eth"
+} */
+{
+  "status": "ok",
+  "data": 59378
+}
+```
+
+
+#### POST /v1/margin/orders/{order-id}/repay 归还借贷
+
+请求参数
+
+| 参数名称       | 是否必须  | 类型     | 描述                                | 默认值  | 取值范围                                     |
+| ----- | ----- | ------ | --------------------------------- | ---- | ---------------------------------------- |
+| order-id | true  | long | 借贷订单 ID，写在path中  |      |      |
+| amount   | true | string | 还款量	 |      |       |
+
+
+响应数据:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
+| ---- | ---- | ---- | ---- | ---- |
+| data | true | long | 订单号  |      |
+
+请求响应例子:
+
+```
+/* POST /v1/margin/orders/59378/repay {
+   "amount": "10.1"
+}*/
+{
+  "status": "ok",
+  "data": 59378
+}
+```
+
+
+#### GET /v1/margin/loan-orders  借贷订单
+
+请求参数
+
+| 参数名称       | 是否必须  | 类型     | 描述        | 默认值  | 取值范围                                     |
+| ----- | ----- | ------ | --------------------------------- | ---- | ---------------------------------------- |
+| symbol | true | string | 交易对  |  |  |
+| currency | true | string | 币种 |  |  |
+| start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd  |     |    |
+| end-date | false | string | 查询结束日期, 日期格式yyyy-mm-dd  |    |    |
+| states | true | string | 状态 |     |   |
+| from   | false | string | 查询起始 ID  |    |     |
+| direct | false | string | 查询方向     |    | prev 向前，next 向后 |
+| size   | false | string | 查询记录大小  |    |     |
+
+
+响应数据:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述 | 取值范围 |
+|-----|-----|-----|-----|------|
+|   id  |  true  |  long  |  订单号 | |
+|   user-id  |  true  |  long  | 用户ID | |
+|   account-id  |  true  |  long  |  账户ID | |
+|   symbol  |  true  |  string  |  交易对 | |
+|   currency  |  true  |  string  |  币种 | |
+| loan-amount | true |string | 借贷本金总额 | |
+| loan-balance | true | string | 未还本金 | |
+| interest-rate | true | string | 利率 | |
+| interest-amount | true | string | 利息总额 | |
+| interest-balance | true | string | 未还利息 | |
+| created-at | true | long | 借贷发起时间 | |
+| accrued-at | true | long | 最近一次计息时间 | |
+| state | true | string | 订单状态 |created 未放款，accrual 已放款，cleared 已还清，invalid 异常|
+
+请求响应例子:
+
+```
+/* GET /v1/margin/orders?symbol=btcusdt 
+
+*/
+{
+    "status": "ok",
+    "data": [
+        {
+            "currency": "btc",
+            "symbol": "btcusdt",
+            "accrued-at": 1511760873587,
+            "loan-amount": "0.333000000000000000",
+            "loan-balance": "0.333000000000000000",
+            "interest-balance": "0.000000000000000000",//利息未还金额
+            "created-at": 1511762673587,
+            "interest-amount": "0.000000000000000000",//利息总金额
+            "interest-rate": "0.000000000000000000",//借贷利率
+            "account-id": 18298,
+            "user-id": 111899,
+            "updated-at": 1511762673654,
+            "id": 232,
+            "state": "accrual"
+        }
+      ]
+}
+
+```
+
+
+#### GET /v1/margin/accounts/balance?symbol={symbol} 借贷账户详情
+
+请求参数
+
+| 参数名称 | 是否必须 | 类型 | 描述 | 默认值 | 取值范围 |
+|-----|-----|-----|-----|-----|-----|
+| symbol | false | string | 交易对，写在path中  |  |  |
+
+
+响应数据:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述 | 取值范围 |
+|-----|-----|-----|-----|------|
+| symbol  |  true  |  string  |  交易对 | |
+| state  |  true  |  string  |  账户状态 |working,fl-sys,fl-mgt,fl-end |
+| risk-rate | true | object | 风险率 | |
+| fl-price | true | string | 爆仓价 | |
+| list | true | array | 子账户列表 | |
+
+请求响应例子:
+
+```
+/* GET /v1/margin/accounts/balance?symbol=btcusdt
+
+*/
+{
+    "status": "ok",
+    "data": [
+        {
+            "id": 18264,
+            "type": "margin",
+            "state": "working",
+            "symbol": "btcusdt",
+            "fl-price": "0",
+            "fl-type": "safe",
+            "risk-rate": "475.952571086994250554",
+            "list": [
+                {
+                    "currency": "btc",
+                    "type": "trade",
+                    "balance": "1168.533000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "frozen",
+                    "balance": "0.000000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "loan",
+                    "balance": "-2.433000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "interest",
+                    "balance": "-0.000533000000000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "trade",//借贷账户可用
+                    "balance": "1313.534000000000000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "frozen",//借贷账户冻结
+                    "balance": "0.000000000000000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "loan",//已借贷
+                    "balance": "-140.234099999999999920"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "interest",//usdt待还利息
+                    "balance": "-0.931206660000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "transfer-out-available",//可转btc
+                    "balance": "1163.872174670000000000"
+                },
+                { "currency": "usdt",
+                    "type": "transfer-out-available",//可转usdt
+                    "balance": "1313.534000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "loan-available",//可借btc
+                    "balance": "8161.876538350676000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "loan-available",//可借usdt
+                    "balance": "49859.765900000000000080"
+                }
+            ]
+        }
+    ]
+}
+
+```
+
 ## 资产划转API(暂停使用)
 
 | 访问地址 | 适用资产类型 |
