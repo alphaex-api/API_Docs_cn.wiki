@@ -4,11 +4,13 @@
 
 ``` symbol 规则： 基础币种+计价币种。如BTC/USDT，symbol为btcusdt；ETH/BTC， symbol为ethbtc。以此类推```
 
+``` 适用于所有火币Pro站在交易的交易对 ``` 
+
 ### 行情API
 
 | 访问地址 | 适用站点 | 适用交易对 |
 |----|----|----|
-| https://api.huobi.pro|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH  |
+| https://api.huobi.pro|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH等  |
 
 #### GET /market/history/kline 获取K线数据
 
