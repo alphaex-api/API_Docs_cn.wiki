@@ -4,7 +4,6 @@
 
 ``` symbol 规则： 基础币种+计价币种。如BTC/USDT，symbol为btcusdt；ETH/BTC， symbol为ethbtc。以此类推```
 
-``` 适用于所有火币Pro站在交易的交易对 ``` 
 
 ### 行情API
 
