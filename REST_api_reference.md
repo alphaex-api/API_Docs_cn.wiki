@@ -965,7 +965,7 @@ list字段说明
 请求响应例子:
 
 ```
-/* GET /v1/order/orders/matchresults */
+/* GET /v1/orders/matchresults */
 {
   "status": "ok",
   "data": [
