@@ -1,6 +1,6 @@
 目前申请apikey请暂时在huobi.com-安全中心中申请。
 
-支持所有在火币Pro站交易中的交易对
+支持**所有在火币Pro站交易中**的交易对
 
 域名建议：国内服务器建议使用api.huobipro.com，其它服务器建议使用api.huobi.pro
 
