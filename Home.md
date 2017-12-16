@@ -2,6 +2,8 @@
 
 支持所有在火币Pro站交易中的交易对
 
+域名建议：国内服务器建议使用api.huobipro.com，其它服务器建议使用api.huobi.pro
+
 # WebSocket行情API<br>
  >  **适用于 huobi.pro**<br>
 
