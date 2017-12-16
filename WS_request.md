@@ -3,9 +3,7 @@
 
 ### 1. 访问地址
 
-| 访问地址 | 适用站点 |适用交易对 |
-|----|----|----|
-| wss://api.huobi.pro/ws|火币PRO huobi.pro| ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC  |
+wss://api.huobi.pro/ws
 
 ### 2. 数据压缩
 WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用pako。（[【pako】](https://github.com/nodeca/pako) 是一个支持压缩和解压 GZIP 的库）
