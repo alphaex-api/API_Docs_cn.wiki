@@ -1,9 +1,5 @@
 # WebSocket API Reference
 
-| 访问地址 | 适用站点 |适用交易对 |
-|----|----|----|
-| wss://api.huobi.pro/ws|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, ETH/BTC, LTC/BTC, ETC/BTC, BCC/BTC, AST/BTC, RCN/BTC, OMG/BTC |
-
 ## 订阅 KLine 数据 market.$symbol.kline.$period
 
 成功建立和 WebSocket API 的连接之后，向 Server 发送如下格式的数据来订阅数据：
@@ -125,7 +121,7 @@ tick 说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc... |
 | period       | true  | string | K线周期          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 
 `[t1, t5]`
@@ -193,7 +189,7 @@ tick 说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc |
+| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc... |
 | type         | true  | string | Depth 类型          |       | step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
 
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
@@ -302,7 +298,7 @@ data 说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       |btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc |
+| symbol       | true  | string | 交易对                |       |btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, ethbtc, ltcbtc, etcbtc, bccbtc... |
 
 正确订阅例子：
 
