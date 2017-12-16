@@ -16,7 +16,6 @@
 # REST行情、交易API<br>
  >  **适用于 huobi.pro**<br>
 
-## REST API
 * [REST API简介](REST_introduction)<br>
 * [签名认证(重要，请仔细阅读)](REST_authentication)<br>
 * [请求说明](REST_request)<br>
