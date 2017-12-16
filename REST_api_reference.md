@@ -1,15 +1,11 @@
 # API Reference
 
-``` 请务必设置user agent为 'User-Agent': 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36' ```
+``` 请务必在header中设置user agent为 'User-Agent': 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36' ```
 
 ``` symbol 规则： 基础币种+计价币种。如BTC/USDT，symbol为btcusdt；ETH/BTC， symbol为ethbtc。以此类推```
 
 
 ### 行情API
-
-| 访问地址 | 适用站点 | 适用交易对 |
-|----|----|----|
-| https://api.huobi.pro|火币PRO huobi.pro| BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH等火币Pro站交易中的交易对  |
 
 #### GET /market/history/kline 获取K线数据
 
@@ -17,7 +13,7 @@
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth    |
+| symbol       | true  | string | 交易对                |       | btcusdt, bccbtc, rcneth ...   |
 | period       | true  | string | K线类型          |       | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
 | size | false | integer | 获取数量 | 150 | [1,2000] |
 
@@ -101,7 +97,7 @@ data 说明:
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| symbol       | true  | string | 交易对                |       | btcusdt, ethusdt, ltcusdt, etcusdt, bccusdt, bccbtc, ethbtc, ltcbtc, etcbtc, kncbtc, zrxbtc, astbtc, rcnbtc, rcneth   |
+| symbol       | true  | string | 交易对                |       | btcusdt, bccbtc, rcneth ...|
 
 响应数据: 
 
