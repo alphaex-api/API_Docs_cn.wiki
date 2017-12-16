@@ -1,4 +1,4 @@
-目前申请apikey请暂时在huobi.com-安全中心中申请。
+目前关于apikey申请和修改，请先登录huobi.pro，之后再访问huobi.com-安全中心中进行相关操作。
 
 支持**所有在火币Pro站交易中**的交易对
 
