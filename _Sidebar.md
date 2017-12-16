@@ -1,7 +1,6 @@
 # WebSocket行情API<br>
  >  **适用于 huobi.pro**<br>
 
-支持BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, BT1/BTC, BT2/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH<br>
 * [WebSocket API简介](WS_introduction)<br>
 * [请求与订阅说明](WS_request)<br>
 * [API Reference](WS_api_reference)<br>
@@ -11,7 +10,6 @@
 # REST行情、交易API<br>
  >  **适用于 huobi.pro**<br>
 
-支持BTC/USDT, ETH/USDT, LTC/USDT, ETC/USDT, BCC/USDT, BCC/BTC, ETH/BTC, LTC/BTC, ETC/BTC, BT1/BTC, BT2/BTC, KNC/BTC, ZRX/BTC, AST/BTC, RCN/BTC, RCN/ETH<br>
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
 * [请求说明](REST_request)<br>
