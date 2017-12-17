@@ -464,7 +464,9 @@ tick 说明:
 | -------------- | ---- | ------ | ----- | ---- |
 | base-currency  | true | string | 基础币种  |      |
 | quote-currency | true | string | 计价币种  |      |
-| symbol         | true | string | 交易对名称 |      |
+| price-precision | true | string | 价格精度位数（0为个位） |      |
+| amount-precision | true | string | 数量精度位数（0为个位） |      |
+| symbol-partition | true | string | 交易区 | main主区，innovation创新区，bifurcation分叉区  |
 
  请求响应例子:
 
