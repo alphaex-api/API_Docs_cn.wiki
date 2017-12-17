@@ -453,7 +453,7 @@ tick 说明:
 ### 公共API
 
 
-####  GET /v1/common/symbols 查询系统支持的所有交易对
+####  GET /v1/common/symbols 查询系统支持的所有交易对及精度
 
  请求参数:
 (无)
