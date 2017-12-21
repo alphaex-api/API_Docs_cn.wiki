@@ -652,7 +652,7 @@ list字段说明
 
 | 参数名称   | 是否必须  | 类型     | 描述    | 默认值  | 取值范围    |
 | ----- | ----- | ------ | --------  | ---- | -------  |
-| account-id | true  | string | 账户 ID 如果使用借贷资产交易，请使用accounts方法获得‘margin’账户的accountid填入 |      |     |
+| account-id | true  | string | 账户 ID，使用accounts方法获得。币币交易使用‘spot’账户的accountid；借贷资产交易，请使用‘margin’账户的accountid |      |     |
 | amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |   |   |
 | price      | false | string | 下单价格，市价单不传该参数   |      |       |
 | source     | false | string | 订单来源    | api，如果使用借贷资产交易，请填写‘margin-api’ |    |
