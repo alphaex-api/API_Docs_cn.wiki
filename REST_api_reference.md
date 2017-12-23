@@ -51,7 +51,7 @@ data 说明:
   "status": "ok",
   "ch": "market.btcusdt.kline.1day",
   "ts": 1499223904680,
-  “Data”: [
+  “data”: [
 {
     "id": 1499184000,
     "amount": 37593.0266,
