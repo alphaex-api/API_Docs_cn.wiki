@@ -363,7 +363,7 @@ data 说明：
 请求响应例子:
 
 ```
-/* GET /market/trade?symbol=ethusdt */
+/* GET /market/history/trade?symbol=ethusdt */
 {
     "status": "ok",
     "ch": "market.ethusdt.trade.detail",
