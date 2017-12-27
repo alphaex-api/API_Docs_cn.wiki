@@ -4,7 +4,7 @@
 
 域名建议：国内服务器建议使用api.huobipro.com，其它服务器建议使用api.huobi.pro
 
-常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ)
+常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ/wiki)
 
 # WebSocket行情API<br>
  >  **适用于 huobi.pro**<br>
