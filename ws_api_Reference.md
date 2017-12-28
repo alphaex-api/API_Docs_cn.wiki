@@ -217,7 +217,7 @@ tick 说明
 {
   "ch": "market.btcusdt.depth.step0",
   "ts": 1489474082831,
-  "data": [
+  "tick": {
     "bids": [
     [9999.3900,0.0098], // [price, amount]
     [9992.5947,0.0560],
@@ -228,14 +228,13 @@ tick 说明
     [10011.3900,2.0000]
     //more data here
     ]
-  ]
   }
 }
 ```
 
-data 说明
+tick 说明
 ```
-  "data": [
+  "tick": {
     "bids": [
     [买1价,买1量]
     [买2价,买2量]
@@ -246,7 +245,7 @@ data 说明
     [卖2价,卖2量]
     //more data here
     ]
-  ]
+  }
 ```
 
 ## 请求 Market Depth 数据 market.$symbol.depth.$type 
@@ -272,7 +271,7 @@ data 说明
   "rep": "market.btcusdt.depth.step0",
   "status": "ok",
   "id": "id10",
-  "data": [
+  "tick": {
     "bids": [
     [9999.3900,0.0098], // [price, amount]
     [9992.5947,0.0560],
@@ -283,7 +282,7 @@ data 说明
     [10011.3900,2.0000]
     //more data here
     ]
-  ]
+  }
 }
 ```
 
