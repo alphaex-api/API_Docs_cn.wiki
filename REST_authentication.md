@@ -26,7 +26,7 @@ APIKEY 可以在火币网页版 ```安全中心``` - ```API 访问```中申请�
  - 必选和可选参数
    每个方法都有一组用于定义 API 调用的必需参数和可选参数。可以在每个方法的说明中查看这些参数及其含义。
    请一定注意：对于**GET**请求，每个方法自带的参数都需要进行签名运算；
-   对于**POST**请求，每个方法自带的参数不进行签名认证，即**POST**请求中需要进行签名运算的只有AccessKeyId、SignatureMethod、SignatureVersion、Timestamp四个参数。
+   对于**POST**请求，每个方法自带的参数不进行签名认证，即**POST**请求中需要进行签名运算的只有AccessKeyId、SignatureMethod、SignatureVersion、Timestamp四个参数，其它参数放在body中。
 
  - 签名
    签名计算得出的值，用于确保签名有效和未被篡改。
