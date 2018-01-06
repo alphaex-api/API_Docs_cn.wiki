@@ -1135,13 +1135,13 @@ list字段说明
 ```
 
 
-#### GET /v1/margin/accounts/balance?symbol={symbol} 借贷账户详情
+#### GET /v1/margin/accounts/balance? 借贷账户详情
 
 请求参数
 
 | 参数名称 | 是否必须 | 类型 | 描述 | 默认值 | 取值范围 |
 |-----|-----|-----|-----|-----|-----|
-| symbol | false | string | 交易对，写在path中  |  |  |
+| symbol | false | string | 交易对，作为get参数  |  |  |
 
 
 响应数据:
