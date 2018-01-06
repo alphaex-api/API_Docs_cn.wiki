@@ -1135,7 +1135,7 @@ list字段说明
 ```
 
 
-#### GET /v1/margin/accounts/balance? 借贷账户详情
+#### GET /v1/margin/accounts/balance 借贷账户详情
 
 请求参数
 
