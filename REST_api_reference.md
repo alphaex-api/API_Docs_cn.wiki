@@ -1265,7 +1265,7 @@ list字段说明
 请求响应例子:
 
 ```
-/* POST /v1/dw/withdraw-virtual/create*/
+/* POST /v1/dw/withdraw/api/create*/
 {
   "address": "0xde709f2102306220921060314715629080e2fb77",
   "amount": "0.05",
