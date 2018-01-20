@@ -530,7 +530,7 @@ currency list
 请求响应例子
 
 ```
-/* GET /v1/timestamp */
+/* GET /v1/common/timestamp */
 {
   "status": "ok",
   "data": 1494900087029
