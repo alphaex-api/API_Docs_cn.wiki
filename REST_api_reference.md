@@ -1079,7 +1079,7 @@ list字段说明
 | symbol | true | string | 交易对  |  |  |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd  |     |    |
 | end-date | false | string | 查询结束日期, 日期格式yyyy-mm-dd  |    |    |
-| states | true | string | 状态 |     |   |
+| states | false | string | 状态 |     |   |
 | from   | false | string | 查询起始 ID  |    |     |
 | direct | false | string | 查询方向     |    | prev 向前，next 向后 |
 | size   | false | string | 查询记录大小  |    |     |
@@ -1297,5 +1297,84 @@ list字段说明
 {
   "status": "ok",
   "data": 700
+}
+```
+
+####  GET /v1/query/deposit-withdraw 查询虚拟币充提记录
+
+请求参数:
+
+| 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
+| ----------- | ---- | ---- | ------------ | ---- | ---- |
+| currency | true | string | 币种  |  |  |
+| type | true | string | 'deposit' or 'withdraw'  |     |    |
+| from   | false | string | 查询起始 ID  |    |     |
+| size   | false | string | 查询记录大小  |    |     |
+
+响应数据:
+
+| 参数名称 | 是否必须 | 数据类型 | 描述 | 取值范围 |
+|-----|-----|-----|-----|------|
+|   id  |  true  |  long  |   | |
+|   type  |  true  |  long  | 类型 | 'deposit' 'withdraw' |
+|   currency  |  true  |  string  |  币种 | |
+| tx-hash | true |string | 交易哈希 | |
+| amount | true | long | 个数 | |
+| address | true | string | 地址 | |
+| address-tag | true | string | 地址标签 | |
+| fee | true | long | 手续费 | |
+| state | true | string | 状态 | 状态参见下表 |
+| created-at | true | long | 发起时间 | |
+| updated-at | true | long | 最后更新时间 | |
+
+###### 虚拟币提现状态定义：
+
+| 状态 | 描述  |
+| submitted | 已提交 |
+| reexamine | 审核中 |
+| canceled  | 已撤销 |
+| pass    | 审批通过 |
+| reject  | 审批拒绝 |
+| pre-transfer | 处理中 |
+| wallet-transfer | 已汇出 |
+| wallet-reject   | 钱包拒绝 |
+| confirmed      | 区块已确认 |
+| confirm-error  | 区块确认错误 |
+| repealed       | 已撤销 |
+
+###### 虚拟币充值状态定义：
+
+|状态|描述|
+|--|--|
+|unknown|状态未知|
+|confirming|确认中|
+|confirmed|确认中|
+|safe|已完成|
+|orphan| 待确认|
+
+请求响应例子:
+
+```
+/* GET /v1/query/deposit-withdraw?currency=xrp&type=deposit&from=5&size=12 */
+
+{
+    
+    "status": "ok",
+    "data": [
+      {
+        "id": 1171,
+        "type": "deposit",
+        "currency": "xrp",
+        "tx-hash": "ed03094b84eafbe4bc16e7ef766ee959885ee5bcb265872baaa9c64e1cf86c2b",
+        "amount": 7.457467,
+        "address": "rae93V8d2mdoUQHwBDBdM4NHCMehRJAsbm",
+        "address-tag": "100040",
+        "fee": 0,
+        "state": "safe",
+        "created-at": 1510912472199,
+        "updated-at": 1511145876575
+      },
+     ...
+    ]
 }
 ```
