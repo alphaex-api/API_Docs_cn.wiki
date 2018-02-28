@@ -973,7 +973,7 @@ list字段说明
 
 ## 借贷交易API （重要：如果使用借贷资产交易，请在下单接口/v1/order/orders/place请求参数source中填写‘margin-api’）
 
-` 目前仅支持usdt交易区除btc外币种 `
+` 目前仅支持 USDT 交易区和 BTC 交易区部分交易对 `
 
 #### POST /v1/dw/transfer-in/margin  现货账户划入至借贷账户
 #### POST /v1/dw/transfer-out/margin  借贷账户划出至现货账户
