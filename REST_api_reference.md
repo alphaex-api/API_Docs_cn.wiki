@@ -1077,7 +1077,6 @@ list字段说明
 | 参数名称       | 是否必须  | 类型     | 描述    | 默认值  | 取值范围   |
 | ----- | ----- | ------ |  -------  | ---- |  ----  |
 | symbol | true | string | 交易对  |  |  |
-| currency | true | string | 币种 |  |  |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd  |     |    |
 | end-date | false | string | 查询结束日期, 日期格式yyyy-mm-dd  |    |    |
 | states | true | string | 状态 |     |   |
@@ -1107,29 +1106,28 @@ list字段说明
 请求响应例子:
 
 ```
-/* GET /v1/margin/orders?symbol=btcusdt 
+/* GET /v1/margin/loan-orders?symbol=btcusdt 
 
 */
 {
-    "status": "ok",
-    "data": [
-        {
-            "currency": "btc",
-            "symbol": "btcusdt",
-            "accrued-at": 1511760873587,
-            "loan-amount": "0.333000000000000000",
-            "loan-balance": "0.333000000000000000",
-            "interest-balance": "0.000000000000000000",//利息未还金额
-            "created-at": 1511762673587,
-            "interest-amount": "0.000000000000000000",//利息总金额
-            "interest-rate": "0.000000000000000000",//借贷利率
-            "account-id": 18298,
-            "user-id": 111899,
-            "updated-at": 1511762673654,
-            "id": 232,
-            "state": "accrual"
-        }
-      ]
+  "status": "ok",
+  "data": [
+    {
+      "loan-balance": "0.100000000000000000",
+      "interest-balance": "0.000200000000000000",
+      "interest-rate": "0.002000000000000000",
+      "loan-amount": "0.100000000000000000",
+      "accrued-at": 1511169724531,
+      "interest-amount": "0.000200000000000000",
+      "symbol": "ethbtc",
+      "currency": "btc",
+      "id": 394,
+      "state": "accrual",
+      "account-id": 17747,
+      "user-id": 119913,
+      "created-at": 1511169724531
+    }
+  ]
 }
 
 ```
