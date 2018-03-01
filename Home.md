@@ -4,7 +4,7 @@
 
 域名建议：
 
-Pro站：国内服务器建议使用api.huobipro.com，其它服务器建议使用api.huobi.pro
+Pro站：国内服务器建议使用 api.huobipro.com ，其它服务器建议使用 api.huobi.pro
 
 HADAX站：api.hadax.com
 
