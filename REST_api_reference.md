@@ -541,7 +541,7 @@ currency list
 
 ### 用户资产API
 
-####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)
+####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)，Pro站和HADAX account-id通用
 
 请求参数:
 
@@ -549,7 +549,7 @@ currency list
 
 响应数据:
 
-| 参数名称  | 是否必须 | 数据类型   | 描述   | 取值范围    |
+| 参数名称  | 是否必须 | 数据类型 | 描述 | 取值范围 |
 | ----- | ---- | ------ | ----- | ----  |
 | id    | true | long   | account-id |    |
 | state | true | string | 账户状态  | working：正常, lock：账户被锁定 |
