@@ -3,7 +3,8 @@
 
 ### 1. 访问地址
 
-wss://api.huobi.pro/ws
+- Pro 站行情请求地址为：wss://api.huobi.pro/ws
+- HADAX 站行情请求地址为：wss://api.hadax.com/ws
 
 ### 2. 数据压缩
 WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用pako。（[【pako】](https://github.com/nodeca/pako) 是一个支持压缩和解压 GZIP 的库）
