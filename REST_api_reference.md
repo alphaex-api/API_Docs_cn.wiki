@@ -453,7 +453,8 @@ tick 说明:
 ### 公共API
 
 
-####  GET /v1/common/symbols 查询系统支持的所有交易对及精度
+####  GET /v1/common/symbols 查询Pro站支持的所有交易对及精度
+####  GET /v1/hadax/common/symbols 查询HADAX站支持的所有交易对及精度
 
  请求参数:
 (无)
@@ -489,7 +490,8 @@ tick 说明:
 }
 ```
 
-####  GET /v1/common/currencys 查询系统支持的所有币种
+####  GET /v1/common/currencys 查询Pro站支持的所有币种
+####  GET /v1/hadax/common/currencys 查询HADAX站支持的所有币种
 
  请求参数:
 
@@ -570,7 +572,8 @@ currency list
 }
 ```
 
-####  GET /v1/account/accounts/{account-id}/balance 查询指定账户的余额
+####  GET /v1/account/accounts/{account-id}/balance 查询Pro站指定账户的余额
+####  GET /v1/hadax/account/accounts/{account-id}/balance  查询HADAX站指定账户的余额
 
 请求参数
 
@@ -646,7 +649,8 @@ list字段说明
 
 ## 交易API
 
-#### POST /v1/order/orders/place 下单
+#### POST /v1/order/orders/place Pro站下单
+#### POST /v1/hadax/order/orders/place HADAX站下单
 
 请求参数
 
