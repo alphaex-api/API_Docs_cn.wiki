@@ -3,6 +3,7 @@
 支持**所有火币Pro站和HADAX站交易中**的交易对
 
 域名建议：
+
 Pro站：国内服务器建议使用api.huobipro.com，其它服务器建议使用api.huobi.pro
 HADAX站：api.hadax.com
 
