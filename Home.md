@@ -4,14 +4,14 @@
 
 域名建议：
 
-Pro站：国内服务器建议使用 api.huobipro.com ，其它服务器建议使用 api.huobi.pro
+Pro站：境内服务器建议使用 api.huobipro.com
 
 HADAX站：api.hadax.com
 
 常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ/wiki)
 
 # WebSocket行情API<br>
- >  **适用于 huobi.pro 及 hadax.com**<br>
+ >  **适用于 火币Pro站和HADAX站**<br>
 
 * [WebSocket API简介](WS_introduction)<br>
 * [请求与订阅说明](WS_request)<br>
@@ -20,7 +20,7 @@ HADAX站：api.hadax.com
 * [代码示例](https://github.com/huobiapi/WebSocket-API-demos)<br>
 
 # REST行情、交易API<br>
- >  **适用于 huobi.pro 及 hadax.com**<br>
+ >  **适用于 火币Pro站和HADAX站**<br>
 
 * [REST API简介](REST_introduction)<br>
 * [签名认证(重要，请仔细阅读)](REST_authentication)<br>
