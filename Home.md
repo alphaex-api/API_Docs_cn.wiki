@@ -10,7 +10,7 @@ HADAX站：api.hadax.com
 
 常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ/wiki)
 
-欢迎有优秀 maker 策略交易量大的用户参与长期做市商项目，请提供以下信息到api_service@huobi.com:
+欢迎有优秀 maker 策略交易量大的用户参与长期做市商项目。如果资产中有大于30BTC资产，请提供以下信息到api_service@huobi.com:
 
 > 1. 提供uid
 > 2. 提供其他交易平台交易量截图
