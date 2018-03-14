@@ -13,7 +13,7 @@ HADAX站：api.hadax.com
 欢迎有优秀 maker 策略交易量大的用户参与长期做市商项目。如果资产中有大于30BTC资产，请提供以下信息到api_service@huobi.com:
 
 > 1. 提供uid
-> 2. 提供其他交易平台交易量截图
+> 2. 提供其他交易平台证明交易量截图（比如30天内成交量，或者VIP等级等）
 
 
 # WebSocket行情API<br>
