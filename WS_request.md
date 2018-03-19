@@ -3,7 +3,7 @@
 
 ### 1. 访问地址
 
-- Pro 站行情请求地址为：wss://api.huobi.pro/ws
+- Pro 站行情请求地址为：wss://api.huobipro.com/ws
 - HADAX 站行情请求地址为：wss://api.hadax.com/ws
 
 ### 2. 数据压缩
