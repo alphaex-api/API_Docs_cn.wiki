@@ -3,8 +3,8 @@
 1. 访问地址
 
 Pro 站：
-行情： https://api.huobi.pro/market
-交易： https://api.huobi.pro/v1
+行情： https://api.huobipro.com/market
+交易： https://api.huobipro.com/v1
 
 HADAX 站：
 行情： https://api.hadax.com/market
