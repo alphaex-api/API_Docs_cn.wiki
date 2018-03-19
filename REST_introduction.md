@@ -4,8 +4,8 @@
 
 | 访问地址 | 适用站点 | 适用功能 | 适用交易对 |
 |----|----|----|----|
-| https://api.huobi.pro/market|火币PRO huobi.pro|    行情    | 所有Pro站交易中的交易对  |
-| https://api.huobi.pro/v1|火币PRO huobi.pro|   交易     | 同上  |
+| https://api.huobipro.com/market|火币PRO  |    行情    | 所有Pro站交易中的交易对  |
+| https://api.huobipro.com/v1|火币PRO  |   交易     | 同上  |
 | https://api.hadax.com/market| HADAX hadax.com|    行情    | 所有HADAX站交易中的交易对  |
 | https://api.hadax.com/v1| HADAX hadax.com|   交易     | 同上  |
 
