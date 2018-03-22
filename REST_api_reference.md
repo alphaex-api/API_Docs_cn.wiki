@@ -454,7 +454,7 @@ tick 说明:
 
 
 ####  GET /v1/common/symbols 查询Pro站支持的所有交易对及精度
-####  GET /v1/hadax/common/symbols 查询HADAX站支持的所有交易对及精度
+
 
  请求参数:
 (无)
@@ -491,7 +491,6 @@ tick 说明:
 ```
 
 ####  GET /v1/common/currencys 查询Pro站支持的所有币种
-####  GET /v1/hadax/common/currencys 查询HADAX站支持的所有币种
 
  请求参数:
 
@@ -572,8 +571,7 @@ currency list
 }
 ```
 
-####  GET /v1/account/accounts/{account-id}/balance 查询Pro站指定账户的余额
-####  GET /v1/hadax/account/accounts/{account-id}/balance  查询HADAX站指定账户的余额
+####  GET /v1/account/accounts/{account-id}/balance 查询韩国站指定账户的余额
 
 请求参数
 
@@ -650,7 +648,6 @@ list字段说明
 ## 交易API
 
 #### POST /v1/order/orders/place Pro站下单
-#### POST /v1/hadax/order/orders/place HADAX站下单
 
 请求参数
 
@@ -881,9 +878,9 @@ list字段说明
 | amount            | true  | string | 订单数量    |   |
 | canceled-at       | false | long   | 订单撤销时间   |    |
 | created-at        | true  | long   | 订单创建时间   |    |
-| field-amount      | true  | string | 已成交数量   |    |
-| field-cash-amount | true  | string | 已成交总金额    |    |
-| field-fees        | true  | string | 已成交手续费（买入为币，卖出为钱） |       |
+| filled-amount      | true  | string | 已成交数量   |    |
+| filled-cash-amount | true  | string | 已成交总金额    |    |
+| filled-fees        | true  | string | 已成交手续费（买入为币，卖出为钱） |       |
 | finished-at       | false | long   | 最后成交时间    |   |
 | id                | true  | long   | 订单ID    |    |
 | price             | true  | string | 订单价格  |    |
@@ -908,9 +905,9 @@ list字段说明
       "price": "100.1000000000",
       "created-at": 1494901162595,
       "type": "buy-limit",
-      "field-amount": "10.1000000000",
-      "field-cash-amount": "1011.0100000000",
-      "field-fees": "0.0202000000",
+      "filled-amount": "10.1000000000",
+      "filled-cash-amount": "1011.0100000000",
+      "filled-fees": "0.0202000000",
       "finished-at": 1494901400468,
       "user-id": 1000,
       "source": "api",
@@ -1243,7 +1240,7 @@ list字段说明
 
 ## 虚拟币提现API
 
-> **仅支持提现到【Pro站提币地址列表中的提币地址】**
+> **仅支持提现到【韩国站提币地址列表中的提币地址】**
 
 
 ####  POST /v1/dw/withdraw/api/create 申请提现虚拟币
