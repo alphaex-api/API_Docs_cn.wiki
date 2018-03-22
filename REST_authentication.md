@@ -1,6 +1,6 @@
 ## 安全认证
 
-目前关于apikey申请和修改，请在“账户 - API管理”页面进行相关操作。其中AccessKey为API 访问密钥，SecretKey为用户对请求进行签名的密钥（仅申请时可见）。Pro站和HADAX站apikey通用。
+目前关于apikey申请和修改，请在“账户 - API管理”页面进行相关操作。其中AccessKey为API 访问密钥，SecretKey为用户对请求进行签名的密钥（仅申请时可见）。Pro站，HADAX站以及韩国站apikey通用。
 
 * **重要提示：这两个密钥与账号安全紧密相关，无论何时都请勿向其它人透露。**
 
