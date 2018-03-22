@@ -1,16 +1,14 @@
 目前关于apikey申请和修改，请在“账户 - API管理”页面进行相关操作。
 
-支持**所有火币Pro站和HADAX站交易中**的交易对
+支持**韩国站交易中**的交易对
 
 域名建议：
 
-Pro站：境内服务器建议使用 api.huobipro.com
+韩国站：境内服务器建议使用 等待槊爷给链接
 
-HADAX站：api.hadax.com
 
 常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ/wiki)
 
-欢迎有优秀 maker 策略交易量大的用户参与长期做市商项目。如果资产中有大于30BTC资产，请提供以下信息到api_service@huobi.com:
 
 > 1. 提供uid
 > 2. 提供其他交易平台证明交易量截图（比如30天内成交量，或者VIP等级等）
@@ -26,7 +24,7 @@ HADAX站：api.hadax.com
 * [代码示例](https://github.com/huobiapi/WebSocket-API-demos)<br>
 
 # REST行情、交易API<br>
- >  **适用于 火币Pro站和HADAX站**<br>
+ >  **适用于 韩国站**<br>
 
 * [REST API简介](REST_introduction)<br>
 * [签名认证(重要，请仔细阅读)](REST_authentication)<br>
