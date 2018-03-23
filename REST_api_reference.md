@@ -453,7 +453,7 @@ tick 说明:
 ### 公共API
 
 
-####  GET /v1/common/symbols 查询Pro站支持的所有交易对及精度
+####  GET /v1/common/symbols 查询韩国站支持的所有交易对及精度
 
 
  请求参数:
@@ -474,23 +474,27 @@ tick 说明:
 ```
 /* GET /v1/common/symbols */
 {
-  "status": "ok",
-  "data": [
-    {
-      "base-currency": "eth",
-      "quote-currency": "usdt",
-      "symbol": "ethusdt"
-    }
-    {
-      "base-currency": "etc",
-      "quote-currency": "usdt",
-      "symbol": "etcusdt"
-    }
-  ]
+    "status": "ok",
+    "data": [
+        {
+            "base-currency": "ltc",
+            "quote-currency": "krw",
+            "price-precision": 8,
+            "amount-precision": 8,
+            "symbol-partition": "main"
+        },
+        {
+            "base-currency": "etc",
+            "quote-currency": "krw",
+            "price-precision": 8,
+            "amount-precision": 8,
+            "symbol-partition": "main"
+        }
+    ]
 }
 ```
 
-####  GET /v1/common/currencys 查询Pro站支持的所有币种
+####  GET /v1/common/currencys 查询韩国站支持的所有币种
 
  请求参数:
 
@@ -540,7 +544,7 @@ currency list
 
 ### 用户资产API
 
-####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)，Pro站和HADAX account-id通用
+####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)
 
 请求参数:
 
@@ -553,7 +557,7 @@ currency list
 | id    | true | long   | account-id |    |
 | state | true | string | 账户状态  | working：正常, lock：账户被锁定 |
 | type  | true | string | 账户类型  | spot：现货账户    |
-
+| subtype  | true | string | 账户子类型  | unknown,system,trade,frozen,reserved,clearing,credit,loan,interest|
 请求响应例子:
 
 ```
@@ -565,7 +569,7 @@ currency list
       "id": 100009,
       "type": "spot",
       "state": "working",
-      "user-id": 1000
+      "subtype": "credit",
     }
   ]
 }
@@ -597,6 +601,7 @@ list字段说明
 | balance  | true | string | 余额   |    |
 | currency | true | string | 币种   |    |
 | type     | true | string | 类型   | trade: 交易余额，frozen: 冻结余额 |
+| address  | true | string | 充值地址|  |
 
 请求响应例子:
 
@@ -612,32 +617,20 @@ list字段说明
       {
         "currency": "usdt",
         "type": "trade",
-        "balance": "500009195917.4362872650"
+        "balance": "500009195917.4362872650",
+        "address":""
       },
       {
         "currency": "usdt",
         "type": "frozen",
-        "balance": "328048.1199920000"
+        "balance": "328048.1199920000",
+        "address":""
       },
      {
         "currency": "etc",
         "type": "trade",
-        "balance": "499999894616.1302471000"
-      },
-      {
-        "currency": "etc",
-        "type": "frozen",
-        "balance": "9786.6783000000"
-      }
-     {
-        "currency": "eth",
-        "type": "trade",
-        "balance": "499999894616.1302471000"
-      },
-      {
-        "currency": "eth”,
-        "type": "frozen",
-        "balance": "9786.6783000000"
+        "balance": "499999894616.1302471000",
+        "address":""
       }
     ],
     "user-id": 1000
