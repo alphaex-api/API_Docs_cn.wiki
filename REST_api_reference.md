@@ -762,9 +762,9 @@ list字段说明
 | amount            | true  | string | 订单数量              |    |
 | canceled-at       | false | long   | 订单撤销时间    |     |
 | created-at        | true  | long   | 订单创建时间    |   |
-| field-amount      | true  | string | 已成交数量    |     |
-| field-cash-amount | true  | string | 已成交总金额     |      |
-| field-fees        | true  | string | 已成交手续费（买入为币，卖出为钱） |     |
+| filled-amount      | true  | string | 已成交数量    |     |
+| filled-cash-amount | true  | string | 已成交总金额     |      |
+| filled-fees        | true  | string | 已成交手续费（买入为币，卖出为钱） |     |
 | finished-at       | false | long   | 最后成交时间    |     |
 | id                | true  | long   | 订单ID    |     |
 | price             | true  | string | 订单价格       |     |
@@ -788,16 +788,14 @@ list字段说明
     "price": "100.1000000000",
     "created-at": 1494901162595,
     "type": "buy-limit",
-    "field-amount": "10.1000000000",
-    "field-cash-amount": "1011.0100000000",
-    "field-fees": "0.0202000000",
+    "filled-amount": "10.1000000000",
+    "filled-cash-amount": "1011.0100000000",
+    "filled-fees": "0.0202000000",
     "finished-at": 1494901400468,
     "user-id": 1000,
     "source": "api",
     "state": "filled",
-    "canceled-at": 0,
-    "exchange": "huobi",
-    "batch": ""
+    "canceled-at": 0
   }
 }
 ```
@@ -854,7 +852,8 @@ list字段说明
 
 | 参数名称   | 是否必须  | 类型     | 描述   | 默认值  | 取值范围   |
 | ---------- | ----- | ------ | ------  | ---- | ----  |
-| symbol     | true  | string | 交易对      |      |btcusdt, bchbtc, rcneth ...  |
+| account-id | true  | string | 账户id   |      |12345  |
+| symbols    | true  | string | 查询的交易对组合，留空表示所有交易对，多个交易对请使用 , 分隔      |      |btcusdt, bchbtc, rcneth ...  |
 | types      | false | string | 查询的订单类型组合，使用','分割  |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |      |
 | end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |    |
@@ -919,7 +918,7 @@ list字段说明
 
 | 参数名称   | 是否必须  | 类型  | 描述   | 默认值  | 取值范围    |
 | ---------- | ----- | ------ | ------ | ---- | ----------- |
-| symbol     | true  | string | 交易对   | btcusdt, bchbtc, rcneth ... |    |
+| symbols     | true  | string | 查询的交易对组合，留空表示所有交易对，多个交易对请使用 , 分隔  | btcusdt, bchbtc, rcneth ... |    |
 | types      | false | string | 查询的订单类型组合，使用','分割   |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
 | start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |   |
 | end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |     |
