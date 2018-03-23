@@ -1244,7 +1244,7 @@ list字段说明
 | ---------- | ---- | ------ | ------ | ---- | ---- |
 | address | true | string   | 提现地址 |      |      |
 | amount     | true | string | 提币数量   |      |      |
-| currency | true | string | 资产类型   |   |  btc, ltc, bch, eth, etc ...(火币韩国支持的币种) |
+| currency | true | string | 资产类型   |   |  btc, ltc, bch, eth, etc ...(火币韩国站支持的币种) |
 | fee     | false | string | 转账手续费  |      |      |
 | addr-tag|false | string | 虚拟币共享地址tag，XRP特有 |  | 格式, "123"类的整数字符串|
 
