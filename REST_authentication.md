@@ -71,7 +71,7 @@ GET\n
 3. 添加小写的访问地址，后面添加换行符\n。
 
 ```
-api.huobi.pro\n
+program-api.huobi.co.kr\n
 ```
 
 4. 访问方法的路径，后面添加换行符\n。
