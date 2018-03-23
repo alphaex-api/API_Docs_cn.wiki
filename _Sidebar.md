@@ -8,7 +8,7 @@
 * [代码示例](https://github.com/huobiapi/WebSocket-API-demos)<br>
 
 # REST行情、交易API<br>
- >  **适用于 韩国站m**<br>
+ >  **适用于 韩国站**<br>
 
 * [REST API简介](REST_introduction)<br>
 * [签名认证](REST_authentication)<br>
