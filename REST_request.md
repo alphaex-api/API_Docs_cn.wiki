@@ -2,13 +2,10 @@
 
 1. 访问地址
 
-Pro 站：
+韩国站：
 行情： https://api.huobipro.com/market
-交易： https://api.huobipro.com/v1
+交易： https://program-api.huobi.co.kr/v1
 
-HADAX 站：
-行情： https://api.hadax.com/market
-交易： https://api.hadax.com/v1
 
 2. POST请求头信息中必须声明 Content-Type:application/json;GET请求头信息中必须声明 Content-Type:application/x-www-form-urlencoded。(汉语用户建议设置 Accept-Language:zh-cn)
 3. 所有请求参数请按照 API 说明进行参数封装。
