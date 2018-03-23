@@ -5,7 +5,7 @@
 | 访问地址 | 适用站点 | 适用功能 | 适用交易对 |
 |----|----|----|----|
 | https://api.huobipro.com/market|韩国站  |    行情    | 所有韩国站交易中的交易对  |
-| https://api.huobipro.com/v1|韩国站  |   交易     | 同上  |
+| https://program-api.huobi.co.kr/v1|韩国站  |   交易     | 同上  |
 
 通过API可以实现以下功能：
 
