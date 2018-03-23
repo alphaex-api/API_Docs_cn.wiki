@@ -15,7 +15,7 @@
 
 
 # WebSocket行情API<br>
- >  **适用于 火币Pro站和HADAX站**<br>
+ >  **适用于 韩国站**<br>
 
 * [WebSocket API简介](WS_introduction)<br>
 * [请求与订阅说明](WS_request)<br>
