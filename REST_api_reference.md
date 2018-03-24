@@ -548,7 +548,7 @@ currency list
 
 无
 
-响应数据:
+响应数据:  //**注意**：此处的返回结果里面，原来的user-id字段变更成了subtype字段
 
 | 参数名称  | 是否必须 | 数据类型 | 描述 | 取值范围 |
 | ----- | ---- | ------ | ----- | ----  |
@@ -592,7 +592,7 @@ currency list
 | type  | true  | string | 账户类型  | spot：现货账户              |
 | list  | false | Array  | 子账户数组 |     |
 
-list字段说明
+list字段说明   //**注意**：此处返回结果与原来相比，增加了一个address字段
 
 | 参数名称   | 是否必须 | 数据类型   | 描述   | 取值范围    |
 | -------- | ---- | ------ | ---- |  ------ |
@@ -694,7 +694,7 @@ list字段说明
 ```
 /* POST /v1/order/orders/{order-id}/submitcancel */
 {
-  "status": "ok",//注意，返回OK表示撤单请求成功。订单是否撤销成功请调用订单查询接口查询该订单状态
+  "status": "ok",//返回OK表示撤单请求成功。订单是否撤销成功请调用订单查询接口查询该订单状态
   "data": "59378"
 }
 ```
@@ -753,6 +753,8 @@ list字段说明
 | order-id | true | string | 订单ID，填在path中 |      |      |
 
 响应数据: 
+ //**注意**：此处的返回报文，与原来相比，有三个字段发生了变更，变更如下：
+field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees->filled-fees
 
 | 参数名称     | 是否必须  | 数据类型   | 描述   | 取值范围     |
 | ----------------- | ----- | ------ | -------  | ----  |
@@ -861,6 +863,11 @@ list字段说明
 | size       | false | string | 查询记录大小      |      |         |
 
 响应数据: 
+ //**注意**：此处的返回报文，与原来相比，有五个字段发生了变更，其中，变更了三个字段的字段名，删除了两个字段，变更如下：
+三个字段名发生变更如下：
+field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees->filled-fees
+删掉的两个字段如下：
+exchange，batch****
 
 | 参数名称    | 是否必须  | 数据类型   | 描述   | 取值范围   |
 | ----------------- | ----- | ------ | ----------------- | ----  |
@@ -902,9 +909,7 @@ list字段说明
       "user-id": 1000,
       "source": "api",
       "state": "filled",
-      "canceled-at": 0,
-      "exchange": "huobi",
-      "batch": ""
+      "canceled-at": 0
     }
   ]
 }
