@@ -548,7 +548,7 @@ currency list
 
 无
 
-响应数据:  //**注意**：此处的返回结果里面，原来的user-id字段变更成了subtype字段
+响应数据:  //**注意**：此处的返回结果里面，原来的user-id字段无意义，所以删掉。新增一个subtype字段
 
 | 参数名称  | 是否必须 | 数据类型 | 描述 | 取值范围 |
 | ----- | ---- | ------ | ----- | ----  |
@@ -592,14 +592,13 @@ currency list
 | type  | true  | string | 账户类型  | spot：现货账户              |
 | list  | false | Array  | 子账户数组 |     |
 
-list字段说明   //**注意**：此处返回结果与原来相比，增加了一个address字段
+list字段说明   
 
 | 参数名称   | 是否必须 | 数据类型   | 描述   | 取值范围    |
 | -------- | ---- | ------ | ---- |  ------ |
 | balance  | true | string | 余额   |    |
 | currency | true | string | 币种   |    |
 | type     | true | string | 类型   | trade: 交易余额，frozen: 冻结余额 |
-| address  | true | string | 充值地址|  |
 
 请求响应例子:
 
@@ -615,20 +614,17 @@ list字段说明   //**注意**：此处返回结果与原来相比，增加了�
       {
         "currency": "usdt",
         "type": "trade",
-        "balance": "500009195917.4362872650",
-        "address":""
+        "balance": "500009195917.4362872650"
       },
       {
         "currency": "usdt",
         "type": "frozen",
-        "balance": "328048.1199920000",
-        "address":""
+        "balance": "328048.1199920000"
       },
      {
         "currency": "etc",
         "type": "trade",
-        "balance": "499999894616.1302471000",
-        "address":""
+        "balance": "499999894616.1302471000"
       }
     ],
     "user-id": 1000
@@ -863,11 +859,10 @@ field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees-
 | size       | false | string | 查询记录大小      |      |         |
 
 响应数据: 
- //**注意**：此处的返回报文，与原来相比，有五个字段发生了变更，其中，变更了三个字段的字段名，删除了两个字段，变更如下：
+ //**注意**：此处的返回报文，与原来相比，变更了三个字段的字段名，变更如下：
 三个字段名发生变更如下：
 field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees->filled-fees
-删掉的两个字段如下：
-exchange，batch****
+
 
 | 参数名称    | 是否必须  | 数据类型   | 描述   | 取值范围   |
 | ----------------- | ----- | ------ | ----------------- | ----  |
