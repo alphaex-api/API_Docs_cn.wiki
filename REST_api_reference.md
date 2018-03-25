@@ -555,7 +555,7 @@ currency list
 | id    | true | long   | account-id |    |
 | state | true | string | 账户状态  | working：正常, lock：账户被锁定 |
 | type  | true | string | 账户类型  | spot：现货账户    |
-| subtype  | true | string | 账户子类型  | unknown,system,trade,frozen,reserved,clearing,credit,loan,interest|
+| subtype  | true | string | 账户子类型  |system -> 系统账户， trade -> 可用资产  frozen-> 冻结资产  clearing-> 清算子账户（系统用）|
 请求响应例子:
 
 ```
