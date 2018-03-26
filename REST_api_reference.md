@@ -844,7 +844,7 @@ field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees-
 
 ####  GET /v1/order/orders 查询当前委托、历史委托
 
-请求参数:
+请求参数: //**注意：**请求参数添加字段：account-id,symbol字段变更成symbols
 
 | 参数名称   | 是否必须  | 类型     | 描述   | 默认值  | 取值范围   |
 | ---------- | ----- | ------ | ------  | ---- | ----  |
@@ -912,7 +912,7 @@ field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees-
 
 ####  GET /v1/order/matchresults 查询当前成交、历史成交
 
-请求参数:
+请求参数:  //**注意：**symbol字段变更成symbols
 
 | 参数名称   | 是否必须  | 类型  | 描述   | 默认值  | 取值范围    |
 | ---------- | ----- | ------ | ------ | ---- | ----------- |
