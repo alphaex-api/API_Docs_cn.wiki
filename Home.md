@@ -4,7 +4,7 @@
 
 域名建议：
 
-韩国站：境内服务器建议使用 等待槊爷给链接
+韩国站：境内服务器建议使用 :https://program-api.huobi.co.kr
 
 
 常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ/wiki)
